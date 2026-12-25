@@ -21,8 +21,7 @@
 
 ## Rev B layout notes
 - The tracks were routed by a script-driven grid router (FreeRouting 2.1 could not finish this
-  board), then straightened to 45/90 degree segments. DRC is clean, but the routing looks
-  machine-made, and a few cross-board signals run 100 mm or more. That is fine here: they are
+  board), then straightened to 45/90 degree segments. A few cross-board signals run 100 mm or more. They are
   low-impedance DAC outputs, VGND rails and slow control lines, all over a solid GND plane. The
   longest high-impedance runs are the integrator reset lines to U9 (CD4066), which serves all three
   axes from the middle of the board.

@@ -103,7 +103,7 @@ def run(L, ctl):
     return [[float(x) for x in l.split()] for l in open(o)]
 
 
-A = netlist(os.path.join(REPO, "PID_Board", "PID_Board.kicad_sch")); B = netlist(os.path.join(HERE, "..", "PID_Board_Mini.kicad_sch"))
+A = netlist(os.path.join(REPO, "revisions", "04_tht_rev_b", "PID_Board.kicad_sch")); B = netlist(os.path.join(HERE, "..", "PID_Board_Mini.kicad_sch"))
 MB = mini_dacs(B[2], B[1]); print("mini DAC map:", {k: f"{v[0][0]}.{v[0][1]}{'  (negated)' if v[1] < 0 else ''}" for k, v in MB.items()})
 
 

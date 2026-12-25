@@ -2,7 +2,7 @@
 
 The PID itself is analog. This firmware reads the motion sensor and radio, feeds the analog PID through the DACs, and turns its three outputs into four ESC pulses.
 
-**Status: tested on a computer only. It has never run on a real board.** Keep the propellers off until every check below has passed.
+Tested in an emulator, not yet on hardware. Keep the propellers off until every check below has passed.
 
 ## Put it on the board
 No programmer or build tools needed.

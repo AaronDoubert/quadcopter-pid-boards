@@ -1,12 +1,6 @@
-# PID_Board_SMT: SMT, cost-reduced, digital-pot version of PID_Board
+# SMT digipot board
 
-`PID_Board_SMT.kicad_pro` is a separate project. `PID_Board/` is unchanged.
-The circuit topology, net names, sheet split and reference designators follow PID_Board.
-This file lists what changed, why, and the alternatives that were considered.
-
-Status:
-- **Schematic:** ERC reports 0 violations on all 6 sheets, and the netlist matches all 142 intended nets.
-- **PCB:** placed and routed on 100 x 100 mm, 2 layers. DRC reports 0 violations, 0 unconnected items and 0 schematic-parity issues (2026-10-21). See section 7.
+The circuit, net names, sheet split and reference designators follow the through-hole board.
 
 Prices are JLCPCB/LCSC qty-1 unit prices, looked up on 2026-10-20. Every BOM part has an
 `LCSC` field, so KiCad's BOM export can go straight to JLCPCB assembly.
@@ -69,7 +63,7 @@ They are hand-soldered and take mechanical load.
 ## 3. Things to know about the SMT passives
 
 - **Integrator and bench-plant caps (5x 1 uF):** 1 uF C0G in 1206 is not stocked at JLC, and SMD film caps aren't either.
-  I used **50 V X7R 1206** (basic part). At ≤ 2.5 V of bias the capacitance loss is a few percent, and the Ki pot trims it out anyway.
+  The board uses **50 V X7R 1206** (basic part). At ≤ 2.5 V of bias the capacitance loss is a few percent, and the Ki pot trims it out anyway.
   X7R does have more dielectric absorption and a wider tolerance than film.
   If integrator drift or windup recovery looks off on the bench, hand-fit a 1 uF PPS film cap (e.g. Panasonic ECHU 1210) in the same footprint area.
 - **D-path input cap (100 nF):** X7R 0805, 50 V. The 10 nF D roll-off caps stay C0G.
@@ -92,7 +86,6 @@ They are hand-soldered and take mechanical load.
 - **The same functions in the THT design:** op-amps $9.23 + DACs $27.44 + trimpots $10.06 + Pololu about $6 + CD4066 $0.93 + ATtinys $3.99 is **about $58** for the major parts alone.
 - **JLC assembly** adds a $3 one-time fee per extended part per order: 15 extended parts is about $45/order, spread over the boards in that order.
   To cut this, swap the 47.5k/165k VSET resistors for basic values and use the basic 22 uF.
-- **The board itself:** an SMT layout should fit well under the current 250 x 100 mm. PCB area is now the next-biggest cost lever.
 
 ## 7. PCB layout
 
@@ -126,10 +119,9 @@ They are hand-soldered and take mechanical load.
 
   Shortening the op-amp inverting nodes is the highest-value cleanup.
 - **Silkscreen:** a few references with no room are hidden from the silkscreen. They still appear on the fab layer, as do the SDA/XDA pin labels on J2 and the PITCH label on J1.
-- **Not done yet:** Gerbers, drill files, and the JLCPCB BOM and CPL files.
 
 ## 8. Regenerating
 
 The schematic is written by `scripts/gen_smt.py` (`python -I gen_smt.py <PID_Board_SMT dir> <expected_nets.json>`).
-It reads two flattened symbols (ATtiny1614, MCP4822) from `../PID_Board/PID_Board.kicad_sch`.
+It reads two flattened symbols (ATtiny1614, MCP4822) from the THT board's `PID_Board.kicad_sch`; the scripts keep the absolute paths of the PC they were written on.
 Editing by hand in KiCad is fine too. Regenerating overwrites those edits.

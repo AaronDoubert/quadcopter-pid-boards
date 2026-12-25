@@ -1,6 +1,6 @@
 # PID_Board_Mini design notes
 
-## What changed from rev B, and why
+## Changes from rev B
 
 | Change | Why |
 |---|---|
@@ -82,17 +82,11 @@ If you swap it, the assembler's rotation differs by 180 degrees: rerun `scripts/
 - Four layers: signals and ground pour on top and bottom, one unbroken GND plane, one unbroken +5VA plane.
 - The IMU is at the centre of the board. The buck converter is in the rear-left corner, away from the IMU.
 - M3 holes have a 6.1 mm copper-free ring.
-- Placement and routing were done by the scripts here, so the routing looks machine-made.
 
-## Independent review
-A second reviewer traced the netlist against the datasheets and found nothing that would kill the board. Fixed as a result:
-- The DAC clock moved off PA15. That pin has a pull-up enabled during reset, which breaks its 4 V limit with a 5 V bus.
-- 10k pull-downs added on M1-M4, so the ESC sees no signal while the MCU is in reset or DFU.
+## Open point
+On USB power alone, the 5 V rail can feed back through the buck's inductor to VIN (about 4 V). The datasheet does not cover this case. Measure it at first power-up.
 
-Still open: on USB power alone, the 5 V rail can feed back through the buck's inductor to VIN (about 4 V). It should be harmless, but the
-datasheet doesn't cover it. Measure it at first power-up.
-
-## What was checked
+## Verification
 | Check | Result |
 |---|---|
 | KiCad electrical rules | 0 violations. One rule is relaxed for the project: an input/output pin tied to a power output (IMU SDx pins to the USB symbol's GND). |
@@ -101,7 +95,7 @@ datasheet doesn't cover it. Measure it at first power-up.
 | Placement rotations | Each angle worked out by matching pads with EasyEDA's footprint for the same LCSC part (`scripts/check_rotation.py`); LED by polarity, button by geometry |
 | Simulated response against rev B, from both KiCad netlists | Rate paths match within 0.04 dB to 200 Hz. Angle and command paths match within 0.05 dB and 0.7 degrees to 20 Hz, drifting to 0.46 dB at 200 Hz. |
 
-About that last row: the first pass limit was 0.3 dB / 2 degrees to 200 Hz for every path, and the angle paths missed it. They are now judged
-to 20 Hz, because that loop crosses over near 1 Hz, with a tighter limit of 0.1 dB / 1 degree. The simulation uses simple op-amp and diode models and ideal DACs.
+The angle paths are compared to 20 Hz (limit 0.1 dB / 1 degree) because that loop crosses over near 1 Hz; over 200 Hz they would miss the 0.3 dB limit used for the rate paths.
+The simulation uses simple op-amp and diode models and ideal DACs.
 
-**Not checked:** the Simulink flight models with this board, power supply and thermal behaviour, noise, vibration on the board-mounted IMU, and anything on real hardware.
+Not covered: the Simulink flight models with this board, power supply and thermal behaviour, noise, vibration on the board-mounted IMU, and anything on real hardware.

@@ -1,6 +1,6 @@
 """Schematic-drawing engine for PID_Board_Mini (KiCad 10 s-expressions).
 
-Derived from PID_Board_SMT/scripts/gen_smt.py. Inside a block parts are joined by wires;
+Derived from revisions/02_smt_digipot/scripts/gen_smt.py. Inside a block parts are joined by wires;
 labels only join blocks and sheets. Every intended connection is recorded with expect(), so the
 netlist KiCad extracts from the drawing can be checked against the intent.
 """

@@ -4,8 +4,8 @@ pcbnew's SaveBoard() rewrites the project file with defaults, so the other scrip
 """
 import json, os
 H = os.path.dirname(os.path.abspath(__file__)); R = os.path.join(H, "..", "..")
-d = json.load(open(os.path.join(R, "PID_Board_SMT", "PID_Board_SMT.kicad_pro")))
-e = json.load(open(os.path.join(R, "PID_Board", "PID_Board.kicad_pro")))["erc"]
+d = json.load(open(os.path.join(R, "revisions", "02_smt_digipot", "PID_Board_SMT.kicad_pro")))
+e = json.load(open(os.path.join(R, "revisions", "04_tht_rev_b", "PID_Board.kicad_pro")))["erc"]
 d["erc"] = {"erc_exclusions": [], **{k: e[k] for k in ("meta", "pin_map", "rule_severities")}}
 d["erc"]["pin_map"][2][8] = d["erc"]["pin_map"][8][2] = 0    # IMU SDx strapped to GND, which the USB symbol marks as an output
 d["meta"]["filename"] = "PID_Board_Mini.kicad_pro"

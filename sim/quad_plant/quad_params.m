@@ -30,7 +30,7 @@ quad.mass.total_1300 = 0.622;   % kg, same quad with a ~155 g 1300 mAh 4S pack (
 quad.g               = 9.80665; % m/s^2, standard gravity
 quad.rho             = 1.225;   % kg/m^3, ISA sea-level air density
 
-%% Geometry (from PID_Board/MOUNTING.md sketch, not yet measured)
+%% Geometry (from revisions/04_tht_rev_b/MOUNTING.md sketch, not yet measured)
 % Motor centres in the frame-centre system (FRD axes, origin = frame centre
 % mark on the top of the bottom plate). MOUNTING.md gives (+-87, +-74.5) mm
 % in KiCad x/y; KiCad x is lateral and -y is the front, so the frame is a

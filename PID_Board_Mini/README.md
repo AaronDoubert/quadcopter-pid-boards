@@ -1,13 +1,12 @@
-# PID_Board_Mini rev A: 50 x 50 mm, SMT, real trimpots
+# PID_Board_Mini rev A
 
-The analog PID flight controller, shrunk from 90 x 210 mm to **50 x 50 mm**. Everything is surface mount
-except the ten trimpots, which stay through-hole so the loops can still be tuned with a screwdriver.
+50 x 50 mm, 4-layer analog PID flight controller. Surface mount except for the ten trimpots.
 
-![3D view](pcb_3d_render.png)
+![3D view](../docs/img/mini_3d.png)
 
-| | rev B (`PID_Board/`) | Mini |
+| | [THT rev B](../revisions/04_tht_rev_b/) | Mini |
 |---|---|---|
-| Size | 90 x 210 mm | 50 x 50 mm (13 % of the area) |
+| Size | 90 x 210 mm | 50 x 50 mm |
 | Microcontrollers | 2 x ATtiny1614 | 1 x STM32G431 |
 | DACs | 5 x MCP4822 | 2 x MCP4728 |
 | Quad op-amps | 7 | 4 |
@@ -16,9 +15,7 @@ except the ten trimpots, which stay through-hole so the loops can still be tuned
 | 5 V supply | external buck module | on the board |
 | Level shifters, 74HC138, TL431, jumpers | yes | none |
 
-The PID is still fully analog, with the same gains per ohm as rev B. [`DESIGN.md`](DESIGN.md) explains what changed and why.
-
-**Status: designed and checked on a computer, never built. The [firmware](firmware/README.md) is written but has only run in simulation.** Build one or two, not a batch.
+Gain per ohm is the same as on rev B. [`DESIGN.md`](DESIGN.md) covers the changes and the reasons.
 
 ## Files
 | | |
@@ -29,7 +26,7 @@ The PID is still fully analog, with the same gains per ohm as rev B. [`DESIGN.md
 | Schematic | [`PID_Board_Mini_schematic.pdf`](PID_Board_Mini_schematic.pdf) |
 | 3D model | [`cad/PID_Board_Mini.step`](cad/PID_Board_Mini.step) |
 
-<img src="pcb_top_render.png" width="420"> <img src="pcb_bottom_render.png" width="420">
+<img src="../docs/img/mini_top.png" width="420"> <img src="../docs/img/mini_bottom.png" width="420">
 
 ## Firmware
 Flashing, the USB console and the first tests: [`firmware/README.md`](firmware/README.md).
