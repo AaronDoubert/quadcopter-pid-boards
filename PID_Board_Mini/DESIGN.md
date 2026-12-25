@@ -33,8 +33,8 @@ No firmware exists yet. Rev B's control ideas carry over, but the code needs wri
 
 | Chip, bus | A | B | C | D |
 |---|---|---|---|---|
-| U3, I2C on PA15 / PB9 | **-**roll angle | roll rate | roll command | yaw rate |
-| U4, I2C on PA9 / PA8 | **-**yaw command | pitch command | pitch rate | **-**pitch angle |
+| U3, I2C3: SCL PA8, SDA PB5 | **-**roll angle | roll rate | roll command | yaw rate |
+| U4, I2C2: SCL PA9, SDA PF0 | **-**yaw command | pitch command | pitch rate | **-**pitch angle |
 
 The three marked **-** must be sent negated. **Getting one wrong turns that loop into positive feedback.** The two angle signs matter most.
 
@@ -52,7 +52,13 @@ Scales from the simulation, needed for its trimpot settings to apply: rates and 
 | Receiver, USART1 | TX PB6, RX PB7 |
 | LED, BOOT0, USB, SWD | PC13 (low = on), PB8, PA11 / PA12, PA13 / PA14 |
 
-Start-up order: DACs to 2048, wait for the filters (about 5 ms), read the gyro, arm, then pull I_HOLD low.
+**The DACs power up at 0 V, not mid-scale**, using their internal 2.048 V reference (factory setting). Select VDD as the reference on all eight
+channels and write 2048 before anything else. Saving that to their EEPROM makes later boots start centred.
+
+Keep the internal pull-ups off on PA8, PA9, PB5, PF0 and PB12: these lines are pulled up to 5 V. Set UCPD1_DBDIS early, because PA9 being high
+can otherwise switch on a 5.1k pull-down on PB6 (receiver TX).
+
+Start-up order: DAC reference and 2048, wait for the filters (about 5 ms), read the gyro, arm, then pull I_HOLD low.
 Release I_HOLD whenever disarmed or at zero throttle. Subtract VG x 0.6 from the PID readings; the VG input itself is not divided.
 
 ## Test points
@@ -67,12 +73,21 @@ signals around the loop to get the loop gain. Leave it open to fly.
 - M3 holes have a 6.1 mm copper-free ring.
 - Placement and routing were done by the scripts here, so the routing looks machine-made.
 
+## Independent review
+A second reviewer traced the netlist against the datasheets and found nothing that would kill the board. Fixed as a result:
+- The DAC clock moved off PA15. That pin has a pull-up enabled during reset, which breaks its 4 V limit with a 5 V bus.
+- 10k pull-downs added on M1-M4, so the ESC sees no signal while the MCU is in reset or DFU.
+
+Still open: on USB power alone, the 5 V rail can feed back through the buck's inductor to VIN (about 4 V). It should be harmless, but the
+datasheet doesn't cover it. Measure it at first power-up.
+
 ## What was checked
 | Check | Result |
 |---|---|
 | KiCad electrical rules | 0 violations. One rule is relaxed for the project: an input/output pin tied to a power output (IMU SDx pins to the USB symbol's GND). |
 | Netlist against the intended connections | 107 of 107 nets match |
 | KiCad board rules | 0 violations, 0 unconnected, 0 differences from the schematic (`fab/drc_report.txt`) |
+| Placement rotations | Each angle worked out by matching pads with EasyEDA's footprint for the same LCSC part (`scripts/check_rotation.py`); LED by polarity, button by geometry |
 | Simulated response against rev B, from both KiCad netlists | Rate paths match within 0.04 dB to 200 Hz. Angle and command paths match within 0.05 dB and 0.7 degrees to 20 Hz, drifting to 0.46 dB at 200 Hz. |
 
 About that last row: the first pass limit was 0.3 dB / 2 degrees to 200 Hz for every path, and the angle paths missed it. They are now judged

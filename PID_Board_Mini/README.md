@@ -34,7 +34,7 @@ The PID is still fully analog, with the same gains per ohm as rev B. [`DESIGN.md
 ## Ordering
 - 4 layers, 1.6 mm, 1 oz. Smallest track 0.15 mm, smallest gap 0.1 mm, vias 0.5 / 0.3 mm. All SMD parts are on the top.
 - The assembly files leave out the trimpots. Buy them from the full BOM and hand-solder them.
-- **Check part rotation in the assembler's preview.** The rotations use a published KiCad-to-JLCPCB correction table and are untested.
+- **Check part rotation in the assembler's preview.** The rotations were worked out against EasyEDA's footprints but not tested in an order.
   Compare pin 1 on every IC, and the bars on D1, D2, D3 and D4, with the top render.
 
 ## Connections
@@ -64,6 +64,7 @@ These are **12-turn** pots. That file's turn counts are for rev B's 25-turn pots
 
 ## First power-up
 1. Before fitting anything to J1 or J2, power it from USB. Measure 3V3 = 3.3 V, 5VA about 4.6 to 5 V, VG = half of 5VA.
+   Also note the voltage on the cathode of D3: about 4 V is expected. Unplug if U6 or L1 gets warm.
 2. Disconnect USB. Power J1 from a bench supply at 8 V with a 100 mA limit: 5VA should now be close to 5.0 V.
 3. Flash the firmware, then with all DACs at mid-scale check that every ERR, P, I, D and U test point sits at VG.
 4. Step a DAC and check the sign and size of each stage before connecting an ESC. Keep the props off until every sign is confirmed.
@@ -76,7 +77,7 @@ W=$(mktemp -d)
 sh scripts/check_sch.sh $W                                   # schematic, ERC, netlist against intent
 python3 verify/compare_revb.py $W                            # circuit simulation against rev B
 sh scripts/prep.sh $W                                        # place (add "42 4" to re-run the placement search)
-/usr/bin/python3 scripts/route.py $W/placed.kicad_pcb $W/routed.kicad_pcb $W 80 2
+/usr/bin/python3 scripts/route.py $W/placed.kicad_pcb $W/routed.kicad_pcb $W 80 1
 sh scripts/finish.sh $W $W/routed.kicad_pcb                  # pours, vias, silkscreen, DRC
 sh scripts/fab.sh $W                                         # everything in fab/, cad/ and the renders
 ```

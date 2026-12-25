@@ -5001,27 +5001,27 @@
 		)
 	)
 	(no_connect
-		(at 104.14 68.58)
+		(at 104.14 71.12)
 		(uuid "99fec5a6-65a0-5a43-ac5f-496f10809be1")
 	)
 	(no_connect
-		(at 104.14 71.12)
+		(at 104.14 78.74)
 		(uuid "ffa34c07-ba76-5183-9890-2b2f135c96a9")
 	)
 	(no_connect
-		(at 104.14 78.74)
+		(at 104.14 81.28)
 		(uuid "7b93d694-7acf-550e-84f2-d45db578011b")
 	)
 	(no_connect
-		(at 104.14 81.28)
+		(at 104.14 119.38)
 		(uuid "dd80bf22-f147-502e-9a2c-c711d80430ee")
 	)
 	(no_connect
-		(at 104.14 119.38)
+		(at 139.7 83.82)
 		(uuid "a1548c07-42d2-5050-9eb1-0c420a5203b3")
 	)
 	(no_connect
-		(at 139.7 83.82)
+		(at 139.7 96.52)
 		(uuid "3f006d7d-c290-5cca-98cc-d78fda12b479")
 	)
 	(no_connect
@@ -5033,7 +5033,7 @@
 		(uuid "726c27be-7157-5eb8-ad7f-1530381a7b09")
 	)
 	(no_connect
-		(at 104.14 99.06)
+		(at 104.14 109.22)
 		(uuid "86612fc5-4e67-57ac-93dd-a8e7cac71357")
 	)
 	(wire
@@ -5364,7 +5364,7 @@
 		(uuid "7341b9bb-2bfe-5f94-9b96-c31b39f05bfa")
 	)
 	(wire
-		(pts (xy 139.7 78.74) (xy 144.78 78.74))
+		(pts (xy 104.14 68.58) (xy 99.06 68.58))
 		(stroke
 			(width 0)
 			(type default)
@@ -5372,12 +5372,12 @@
 		(uuid "2886ab0d-86ab-59cd-ad96-7adbfba0470e")
 	)
 	(label "SDA_B"
-		(at 144.78 78.74 0)
+		(at 99.06 68.58 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "09b7acac-62ca-52e6-9394-2a792707e6e4")
 	)
@@ -5400,7 +5400,7 @@
 		(uuid "af044f5a-2c7a-5d5c-82c5-65db673821ca")
 	)
 	(wire
-		(pts (xy 139.7 96.52) (xy 144.78 96.52))
+		(pts (xy 139.7 78.74) (xy 144.78 78.74))
 		(stroke
 			(width 0)
 			(type default)
@@ -5408,7 +5408,7 @@
 		(uuid "17bdeac2-1f55-5e2d-a8bc-90508920ec5a")
 	)
 	(label "SCL_A"
-		(at 144.78 96.52 0)
+		(at 144.78 78.74 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5418,7 +5418,7 @@
 		(uuid "c8c2dbc4-0cc8-5474-b416-e135eb901f70")
 	)
 	(wire
-		(pts (xy 104.14 109.22) (xy 99.06 109.22))
+		(pts (xy 104.14 99.06) (xy 99.06 99.06))
 		(stroke
 			(width 0)
 			(type default)
@@ -5426,7 +5426,7 @@
 		(uuid "84bae307-e78d-5c34-8c70-0af9f9f5a9dc")
 	)
 	(label "SDA_A"
-		(at 99.06 109.22 180)
+		(at 99.06 99.06 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -13904,6 +13904,606 @@
 	)
 	(symbol
 		(lib_id "Device:R")
+		(at 137.16 196.85 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "16cd4495-e78f-5f11-921a-b2ddcaa41255")
+		(property "Reference" "R31"
+			(at 137.16 194.31 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 137.16 199.39 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 137.16 196.85 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 137.16 196.85 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25744"
+			(at 137.16 196.85 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7c280d86-e657-5f36-9c15-8ec48b59008a")
+		)
+		(pin "2"
+			(uuid "b43dea26-adc6-5503-b86a-f42759a8be52")
+		)
+		(instances
+			(project "PID_Board_Mini"
+				(path "/109a10fe-fbbd-565a-a05e-4e72ce0b388f"
+					(reference "R31")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts (xy 133.35 196.85) (xy 130.81 196.85))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "44e25c93-27ec-5d34-81b4-4838bd4dca9e")
+	)
+	(label "M1_ESC"
+		(at 130.81 196.85 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "65cfc4d4-49bf-5ef4-955b-7fc96367bc3c")
+	)
+	(wire
+		(pts (xy 140.97 196.85) (xy 143.51 196.85))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "003f9f9d-a018-53b4-a205-6e7ee8b46ae3")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 143.51 196.85 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "1e134ff2-3b6a-5144-a7f8-d92f45ddf286")
+		(property "Reference" "#PWR0055"
+			(at 143.51 194.31 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 148.59 196.85 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 143.51 196.85 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 143.51 196.85 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ff37d634-ceda-5b0d-b43b-8919ca0e6df1")
+		)
+		(instances
+			(project "PID_Board_Mini"
+				(path "/109a10fe-fbbd-565a-a05e-4e72ce0b388f"
+					(reference "#PWR0055")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 137.16 205.74 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "3b4c5508-4181-5c7a-994d-fd2205980c02")
+		(property "Reference" "R32"
+			(at 137.16 203.2 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 137.16 208.28 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 137.16 205.74 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 137.16 205.74 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25744"
+			(at 137.16 205.74 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7e773049-a534-5b1c-945e-269d1b30e2cc")
+		)
+		(pin "2"
+			(uuid "edf50f61-08a7-5b44-9f18-75b0272dafc4")
+		)
+		(instances
+			(project "PID_Board_Mini"
+				(path "/109a10fe-fbbd-565a-a05e-4e72ce0b388f"
+					(reference "R32")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts (xy 133.35 205.74) (xy 130.81 205.74))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "16780bd1-2d89-5702-aca8-b09770389b97")
+	)
+	(label "M2_ESC"
+		(at 130.81 205.74 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "b03644c3-01c8-5847-bd6f-2d9a5fd0dd3a")
+	)
+	(wire
+		(pts (xy 140.97 205.74) (xy 143.51 205.74))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3fcc0f19-1719-5271-9cb2-e4f0ccd1f0f9")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 143.51 205.74 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "36317527-1561-5e58-a0cf-01129e351ded")
+		(property "Reference" "#PWR0056"
+			(at 143.51 203.2 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 148.59 205.74 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 143.51 205.74 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 143.51 205.74 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3950efd4-a0f5-5d0b-9b32-ef03e3fc029c")
+		)
+		(instances
+			(project "PID_Board_Mini"
+				(path "/109a10fe-fbbd-565a-a05e-4e72ce0b388f"
+					(reference "#PWR0056")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 137.16 214.63 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "d0713378-06cc-50f5-9ada-be66351c7160")
+		(property "Reference" "R33"
+			(at 137.16 212.09 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 137.16 217.17 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 137.16 214.63 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 137.16 214.63 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25744"
+			(at 137.16 214.63 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d1ac4a9f-08b8-539f-961c-fcd361109a34")
+		)
+		(pin "2"
+			(uuid "c3388f2a-8194-5c12-bab8-5473ca084a11")
+		)
+		(instances
+			(project "PID_Board_Mini"
+				(path "/109a10fe-fbbd-565a-a05e-4e72ce0b388f"
+					(reference "R33")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts (xy 133.35 214.63) (xy 130.81 214.63))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1644d319-d110-5a48-b152-b563a0150a39")
+	)
+	(label "M3_ESC"
+		(at 130.81 214.63 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "db127de6-e028-531b-b61e-004125ff7bf0")
+	)
+	(wire
+		(pts (xy 140.97 214.63) (xy 143.51 214.63))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8dc69e6e-68f7-5dad-9292-bd8be5a40391")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 143.51 214.63 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "060bf4a3-968a-5fca-ab08-bfa68f578964")
+		(property "Reference" "#PWR0057"
+			(at 143.51 212.09 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 148.59 214.63 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 143.51 214.63 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 143.51 214.63 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a2f65bb2-2476-5829-bb14-5ac5b137ae1e")
+		)
+		(instances
+			(project "PID_Board_Mini"
+				(path "/109a10fe-fbbd-565a-a05e-4e72ce0b388f"
+					(reference "#PWR0057")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 137.16 223.52 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "a4d8ef0c-f654-5638-95c6-9975188ccb00")
+		(property "Reference" "R34"
+			(at 137.16 220.98 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 137.16 226.06 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 137.16 223.52 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 137.16 223.52 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25744"
+			(at 137.16 223.52 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "87d15efd-fc31-5cf4-8bf0-74435c76bd5b")
+		)
+		(pin "2"
+			(uuid "f84f5666-3feb-5fcd-a47b-655c64e7465f")
+		)
+		(instances
+			(project "PID_Board_Mini"
+				(path "/109a10fe-fbbd-565a-a05e-4e72ce0b388f"
+					(reference "R34")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts (xy 133.35 223.52) (xy 130.81 223.52))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2309c239-7bb0-5683-a0f5-9da2ed8a0ec8")
+	)
+	(label "M4_ESC"
+		(at 130.81 223.52 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "c1f24315-178d-563d-8fd8-e5d55f6d9f56")
+	)
+	(wire
+		(pts (xy 140.97 223.52) (xy 143.51 223.52))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "29a8ce90-580e-5174-9381-f7d389a9f81a")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 143.51 223.52 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "74978ecd-e22a-5c91-99b5-610460f0247d")
+		(property "Reference" "#PWR0058"
+			(at 143.51 220.98 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 148.59 223.52 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 143.51 223.52 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 143.51 223.52 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c4d9e68f-e353-5b4f-a9a3-d13a063c7c32")
+		)
+		(instances
+			(project "PID_Board_Mini"
+				(path "/109a10fe-fbbd-565a-a05e-4e72ce0b388f"
+					(reference "#PWR0058")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
 		(at 180.34 198.12 90)
 		(unit 1)
 		(exclude_from_sim no)
@@ -13955,10 +14555,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "7c280d86-e657-5f36-9c15-8ec48b59008a")
+			(uuid "cbf545b9-33df-56ff-88b9-d9c513aa1a9a")
 		)
 		(pin "2"
-			(uuid "b43dea26-adc6-5503-b86a-f42759a8be52")
+			(uuid "41d7a0c3-8382-50e5-b5d2-d4708dbd95d0")
 		)
 		(instances
 			(project "PID_Board_Mini"
@@ -13975,7 +14575,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "44e25c93-27ec-5d34-81b4-4838bd4dca9e")
+		(uuid "3f2d3763-ccc0-5b16-8d9b-f08a719efdfd")
 	)
 	(label "ESC_CUR"
 		(at 173.99 198.12 180)
@@ -13985,7 +14585,7 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "65cfc4d4-49bf-5ef4-955b-7fc96367bc3c")
+		(uuid "aabc6fe2-70a1-5fd0-9c03-ac29cf8c7391")
 	)
 	(wire
 		(pts (xy 184.15 198.12) (xy 186.69 198.12))
@@ -13993,7 +14593,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "003f9f9d-a018-53b4-a205-6e7ee8b46ae3")
+		(uuid "e0864e3a-25f5-5b6f-82ce-b52215cb44f8")
 	)
 	(label "ADC_CUR"
 		(at 186.69 198.12 0)
@@ -14003,7 +14603,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "ff37d634-ceda-5b0d-b43b-8919ca0e6df1")
+		(uuid "04b15710-a0fc-5458-9c66-8c8cb761857b")
 	)
 	(symbol
 		(lib_id "Device:C")
@@ -14060,10 +14660,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "7e773049-a534-5b1c-945e-269d1b30e2cc")
+			(uuid "9140d17e-4d36-50d4-b7e2-7e386d2ace2d")
 		)
 		(pin "2"
-			(uuid "edf50f61-08a7-5b44-9f18-75b0272dafc4")
+			(uuid "104a93bd-e338-5a8f-9837-b04532263424")
 		)
 		(instances
 			(project "PID_Board_Mini"
@@ -14080,7 +14680,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "16780bd1-2d89-5702-aca8-b09770389b97")
+		(uuid "51d682f5-63ba-5100-922b-272d99bd1acd")
 	)
 	(label "ADC_CUR"
 		(at 203.2 195.58 90)
@@ -14090,7 +14690,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "b03644c3-01c8-5847-bd6f-2d9a5fd0dd3a")
+		(uuid "39becfbe-a592-5c48-9050-2d78ec0ee661")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -14100,8 +14700,8 @@
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "1e134ff2-3b6a-5144-a7f8-d92f45ddf286")
-		(property "Reference" "#PWR0055"
+		(uuid "8cc8ab2c-51ae-5eb2-b450-dfe9bb34ed7f")
+		(property "Reference" "#PWR0059"
 			(at 203.2 203.2 0)
 			(hide yes)
 			(effects
@@ -14137,12 +14737,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "3fcc0f19-1719-5271-9cb2-e4f0ccd1f0f9")
+			(uuid "9a12957a-4a66-59ed-b83b-33756f3d746a")
 		)
 		(instances
 			(project "PID_Board_Mini"
 				(path "/109a10fe-fbbd-565a-a05e-4e72ce0b388f"
-					(reference "#PWR0055")
+					(reference "#PWR0059")
 					(unit 1)
 				)
 			)
@@ -14158,7 +14758,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "3950efd4-a0f5-5d0b-9b32-ef03e3fc029c")
+		(uuid "4a2a8241-e44b-5066-8715-2e53f09708e0")
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x04")
@@ -14213,16 +14813,16 @@
 			)
 		)
 		(pin "1"
-			(uuid "d1ac4a9f-08b8-539f-961c-fcd361109a34")
+			(uuid "a0209f61-1870-5c31-a7e0-76bd24f62ffa")
 		)
 		(pin "2"
-			(uuid "c3388f2a-8194-5c12-bab8-5473ca084a11")
+			(uuid "56152130-ae93-5708-9e4e-e68a2e3fe62d")
 		)
 		(pin "3"
-			(uuid "1644d319-d110-5a48-b152-b563a0150a39")
+			(uuid "d24c1b3f-1552-568b-abe9-55062bcf0355")
 		)
 		(pin "4"
-			(uuid "db127de6-e028-531b-b61e-004125ff7bf0")
+			(uuid "267ddfd6-13e5-58a4-8000-0d9c022b1396")
 		)
 		(instances
 			(project "PID_Board_Mini"
@@ -14239,7 +14839,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "8dc69e6e-68f7-5dad-9292-bd8be5a40391")
+		(uuid "90e15ec5-eea6-59b1-b1d5-d8b4149a6cc6")
 	)
 	(symbol
 		(lib_id "power:+5V")
@@ -14249,8 +14849,8 @@
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "36317527-1561-5e58-a0cf-01129e351ded")
-		(property "Reference" "#PWR0056"
+		(uuid "70bc0129-9f55-5e70-98f3-32c070193bdf")
+		(property "Reference" "#PWR0060"
 			(at 241.3 121.92 90)
 			(hide yes)
 			(effects
@@ -14286,12 +14886,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "a2f65bb2-2476-5829-bb14-5ac5b137ae1e")
+			(uuid "febfa8e1-454b-5987-b245-9419ac201f0c")
 		)
 		(instances
 			(project "PID_Board_Mini"
 				(path "/109a10fe-fbbd-565a-a05e-4e72ce0b388f"
-					(reference "#PWR0056")
+					(reference "#PWR0060")
 					(unit 1)
 				)
 			)
@@ -14303,7 +14903,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "87d15efd-fc31-5cf4-8bf0-74435c76bd5b")
+		(uuid "63a077c3-7786-58e6-8c19-de65607a5a37")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -14313,8 +14913,8 @@
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "060bf4a3-968a-5fca-ab08-bfa68f578964")
-		(property "Reference" "#PWR0057"
+		(uuid "2a9712a0-8021-5410-837f-8db84833761b")
+		(property "Reference" "#PWR0061"
 			(at 246.38 124.46 270)
 			(hide yes)
 			(effects
@@ -14351,12 +14951,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "f84f5666-3feb-5fcd-a47b-655c64e7465f")
+			(uuid "bdf01afa-aa8e-5139-a3d8-19a82fa53f66")
 		)
 		(instances
 			(project "PID_Board_Mini"
 				(path "/109a10fe-fbbd-565a-a05e-4e72ce0b388f"
-					(reference "#PWR0057")
+					(reference "#PWR0061")
 					(unit 1)
 				)
 			)
@@ -14368,7 +14968,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "2309c239-7bb0-5683-a0f5-9da2ed8a0ec8")
+		(uuid "b6d175ad-4ee4-5880-bd11-add1ff8298a6")
 	)
 	(label "CRSF_RX"
 		(at 246.38 129.54 180)
@@ -14378,7 +14978,7 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "c1f24315-178d-563d-8fd8-e5d55f6d9f56")
+		(uuid "b9e046c3-572f-59f8-a5a8-acf075838e8f")
 	)
 	(wire
 		(pts (xy 248.92 132.08) (xy 246.38 132.08))
@@ -14386,7 +14986,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "29a8ce90-580e-5174-9381-f7d389a9f81a")
+		(uuid "7e63464e-c370-58bb-82f0-f7841d4a9c38")
 	)
 	(label "CRSF_TX"
 		(at 246.38 132.08 180)
@@ -14396,7 +14996,7 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "c4d9e68f-e353-5b4f-a9a3-d13a063c7c32")
+		(uuid "1e59ef2e-288b-5ede-8880-eca230848c40")
 	)
 	(text "1 5V, 2 GND, 3 receiver TX, 4 receiver RX"
 		(exclude_from_sim no)
@@ -14407,7 +15007,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "cbf545b9-33df-56ff-88b9-d9c513aa1a9a")
+		(uuid "d1cdb918-469a-53a5-86bf-1123dc696f05")
 	)
 	(text "USB: flashing, tuning log, bench power"
 		(exclude_from_sim no)
@@ -14419,7 +15019,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "41d7a0c3-8382-50e5-b5d2-d4708dbd95d0")
+		(uuid "b8bd618f-7472-5228-b1e1-41c747117a7d")
 	)
 	(symbol
 		(lib_id "Connector:USB_B_Micro")
@@ -14474,22 +15074,22 @@
 			)
 		)
 		(pin "1"
-			(uuid "3f2d3763-ccc0-5b16-8d9b-f08a719efdfd")
+			(uuid "df30e154-694b-52de-b9ba-e18c29a073d9")
 		)
 		(pin "2"
-			(uuid "aabc6fe2-70a1-5fd0-9c03-ac29cf8c7391")
+			(uuid "d728202c-cf50-5655-af25-70fed9d7bd0b")
 		)
 		(pin "3"
-			(uuid "e0864e3a-25f5-5b6f-82ce-b52215cb44f8")
+			(uuid "e3cdcae1-cc60-5ed7-8b4d-594b170c69ad")
 		)
 		(pin "4"
-			(uuid "04b15710-a0fc-5458-9c66-8c8cb761857b")
+			(uuid "c5ea3927-06ea-5b74-ab02-bc28110c353a")
 		)
 		(pin "5"
-			(uuid "9140d17e-4d36-50d4-b7e2-7e386d2ace2d")
+			(uuid "2514907c-a5c7-540f-baba-edcb3ec9e452")
 		)
 		(pin "SH"
-			(uuid "104a93bd-e338-5a8f-9837-b04532263424")
+			(uuid "5d9fd4ac-0165-5bdd-a359-65a51abdb715")
 		)
 		(instances
 			(project "PID_Board_Mini"
@@ -14506,7 +15106,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "51d682f5-63ba-5100-922b-272d99bd1acd")
+		(uuid "17427f33-30cf-5665-a5a0-81385b06a53c")
 	)
 	(global_label "VBUS"
 		(shape passive)
@@ -14517,7 +15117,7 @@
 			)
 			(justify left)
 		)
-		(uuid "39becfbe-a592-5c48-9050-2d78ec0ee661")
+		(uuid "c4de2a4b-0788-5adb-be7d-9eed9d10538a")
 	)
 	(wire
 		(pts (xy 238.76 177.8) (xy 241.3 177.8))
@@ -14525,7 +15125,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "9a12957a-4a66-59ed-b83b-33756f3d746a")
+		(uuid "02a72de1-4558-5913-bae1-06391a6d66be")
 	)
 	(label "USB_DM"
 		(at 241.3 177.8 0)
@@ -14535,7 +15135,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "4a2a8241-e44b-5066-8715-2e53f09708e0")
+		(uuid "54fb0961-1cf9-5dc2-bea7-92a3ad3ebc7e")
 	)
 	(wire
 		(pts (xy 238.76 175.26) (xy 241.3 175.26))
@@ -14543,7 +15143,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "a0209f61-1870-5c31-a7e0-76bd24f62ffa")
+		(uuid "2ee602a1-f3bd-56a0-8965-d9e97fd798d9")
 	)
 	(label "USB_DP"
 		(at 241.3 175.26 0)
@@ -14553,11 +15153,11 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "56152130-ae93-5708-9e4e-e68a2e3fe62d")
+		(uuid "bb576f4a-7a62-5d6e-9e49-f136397b8802")
 	)
 	(no_connect
 		(at 238.76 180.34)
-		(uuid "d24c1b3f-1552-568b-abe9-55062bcf0355")
+		(uuid "6bd7464d-b861-5e81-95b2-f36e822d7937")
 	)
 	(wire
 		(pts (xy 228.6 185.42) (xy 231.14 185.42))
@@ -14565,7 +15165,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "267ddfd6-13e5-58a4-8000-0d9c022b1396")
+		(uuid "1b987c82-47ed-5fa5-89f4-1e5c52958a06")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -14575,8 +15175,8 @@
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "74978ecd-e22a-5c91-99b5-610460f0247d")
-		(property "Reference" "#PWR0058"
+		(uuid "3776f14e-50b7-5718-aef0-49ca4c8fa443")
+		(property "Reference" "#PWR0062"
 			(at 231.14 182.88 0)
 			(hide yes)
 			(effects
@@ -14612,12 +15212,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "90e15ec5-eea6-59b1-b1d5-d8b4149a6cc6")
+			(uuid "cde18c82-5c16-5d98-a4d5-0e592483bb51")
 		)
 		(instances
 			(project "PID_Board_Mini"
 				(path "/109a10fe-fbbd-565a-a05e-4e72ce0b388f"
-					(reference "#PWR0058")
+					(reference "#PWR0062")
 					(unit 1)
 				)
 			)
@@ -14676,22 +15276,22 @@
 			)
 		)
 		(pin "1"
-			(uuid "febfa8e1-454b-5987-b245-9419ac201f0c")
+			(uuid "46ffea3a-3ef1-5c10-a114-8c264c11a12e")
 		)
 		(pin "2"
-			(uuid "63a077c3-7786-58e6-8c19-de65607a5a37")
+			(uuid "3f46f79c-fa12-5cb2-8544-1830bfcd0830")
 		)
 		(pin "3"
-			(uuid "bdf01afa-aa8e-5139-a3d8-19a82fa53f66")
+			(uuid "6ffff0cf-9142-5132-bcf6-67d84cda7cfa")
 		)
 		(pin "4"
-			(uuid "b6d175ad-4ee4-5880-bd11-add1ff8298a6")
+			(uuid "55cf1d61-0f23-51b8-ba71-990d59d659b8")
 		)
 		(pin "5"
-			(uuid "b9e046c3-572f-59f8-a5a8-acf075838e8f")
+			(uuid "be230766-5251-511f-aebb-d7a0e6a7549f")
 		)
 		(pin "6"
-			(uuid "7e63464e-c370-58bb-82f0-f7841d4a9c38")
+			(uuid "e97df1b8-5bb6-532d-b492-01e217900802")
 		)
 		(instances
 			(project "PID_Board_Mini"
@@ -14708,7 +15308,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "1e59ef2e-288b-5ede-8880-eca230848c40")
+		(uuid "eec5a250-8969-5bbb-a200-c838ba46dfae")
 	)
 	(label "USB_DP"
 		(at 259.08 175.26 180)
@@ -14718,7 +15318,7 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "d1cdb918-469a-53a5-86bf-1123dc696f05")
+		(uuid "2333379a-2192-52eb-a9dc-579ae11f9029")
 	)
 	(wire
 		(pts (xy 271.78 175.26) (xy 274.32 175.26))
@@ -14726,7 +15326,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "b8bd618f-7472-5228-b1e1-41c747117a7d")
+		(uuid "91e89f19-7690-5151-9c77-af9cbdc743ef")
 	)
 	(label "USB_DP"
 		(at 274.32 175.26 0)
@@ -14736,7 +15336,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "df30e154-694b-52de-b9ba-e18c29a073d9")
+		(uuid "cd95ae3c-0354-5173-8157-8e45b144afda")
 	)
 	(wire
 		(pts (xy 261.62 177.8) (xy 259.08 177.8))
@@ -14744,7 +15344,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "d728202c-cf50-5655-af25-70fed9d7bd0b")
+		(uuid "c1d8470e-5621-5dec-9f9d-767ae8feed0d")
 	)
 	(label "USB_DM"
 		(at 259.08 177.8 180)
@@ -14754,7 +15354,7 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "e3cdcae1-cc60-5ed7-8b4d-594b170c69ad")
+		(uuid "8789aaea-06ef-56a4-9861-a0ff2a061a06")
 	)
 	(wire
 		(pts (xy 271.78 177.8) (xy 274.32 177.8))
@@ -14762,7 +15362,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "c5ea3927-06ea-5b74-ab02-bc28110c353a")
+		(uuid "88dac7a2-86c7-5fa8-b7e9-b93405a9ca45")
 	)
 	(label "USB_DM"
 		(at 274.32 177.8 0)
@@ -14772,7 +15372,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "2514907c-a5c7-540f-baba-edcb3ec9e452")
+		(uuid "a7b3246e-3c57-57bf-bb45-3c7a2e6fd3e8")
 	)
 	(wire
 		(pts (xy 266.7 182.88) (xy 266.7 185.42))
@@ -14780,7 +15380,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "5d9fd4ac-0165-5bdd-a359-65a51abdb715")
+		(uuid "f5a285c9-31ec-57ec-949d-12e919a1e0fb")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -14790,8 +15390,8 @@
 		(in_bom no)
 		(on_board no)
 		(dnp no)
-		(uuid "8cc8ab2c-51ae-5eb2-b450-dfe9bb34ed7f")
-		(property "Reference" "#PWR0059"
+		(uuid "dcec0e08-03ac-5b41-8cd8-5dd590091664")
+		(property "Reference" "#PWR0063"
 			(at 266.7 182.88 0)
 			(hide yes)
 			(effects
@@ -14827,12 +15427,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "17427f33-30cf-5665-a5a0-81385b06a53c")
+			(uuid "9d848bf8-337c-595b-88c5-3601e10327eb")
 		)
 		(instances
 			(project "PID_Board_Mini"
 				(path "/109a10fe-fbbd-565a-a05e-4e72ce0b388f"
-					(reference "#PWR0059")
+					(reference "#PWR0063")
 					(unit 1)
 				)
 			)
@@ -14844,7 +15444,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "c4de2a4b-0788-5adb-be7d-9eed9d10538a")
+		(uuid "168ec3f3-cac4-5811-8cf0-8ff70596a966")
 	)
 	(global_label "VBUS"
 		(shape passive)
@@ -14855,7 +15455,7 @@
 			)
 			(justify left)
 		)
-		(uuid "02a72de1-4558-5913-bae1-06391a6d66be")
+		(uuid "606cd0a9-7c71-5791-83a9-d29db064d9e2")
 	)
 	(text "SWD pads"
 		(exclude_from_sim no)
@@ -14867,7 +15467,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "54fb0961-1cf9-5dc2-bea7-92a3ad3ebc7e")
+		(uuid "679ae862-cabd-5ef1-b07d-4870993bc100")
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
@@ -14914,7 +15514,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "2ee602a1-f3bd-56a0-8965-d9e97fd798d9")
+			(uuid "b5fe8d44-2fe4-5789-9302-de104aec6fd9")
 		)
 		(instances
 			(project "PID_Board_Mini"
@@ -14931,7 +15531,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "bb576f4a-7a62-5d6e-9e49-f136397b8802")
+		(uuid "6b2b24e8-df79-5b37-8383-81ad45aa71d8")
 	)
 	(label "SWDIO"
 		(at 238.76 212.09 180)
@@ -14941,7 +15541,7 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "6bd7464d-b861-5e81-95b2-f36e822d7937")
+		(uuid "2ee2e6ae-03da-5065-9331-261bf13a40d8")
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
@@ -14988,7 +15588,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "1b987c82-47ed-5fa5-89f4-1e5c52958a06")
+			(uuid "e3a4b9b2-d443-59c4-9ab5-4a41abfecf13")
 		)
 		(instances
 			(project "PID_Board_Mini"
@@ -15005,7 +15605,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "cde18c82-5c16-5d98-a4d5-0e592483bb51")
+		(uuid "90f5e446-e461-5cf6-8c8e-b7a873ec0cb1")
 	)
 	(label "SWCLK"
 		(at 238.76 219.71 180)
@@ -15015,7 +15615,7 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "46ffea3a-3ef1-5c10-a114-8c264c11a12e")
+		(uuid "c9062aad-e045-5ad4-a2b3-e44a5fd5804c")
 	)
 	(symbol
 		(lib_id "Connector:TestPoint")
@@ -15062,7 +15662,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "3f46f79c-fa12-5cb2-8544-1830bfcd0830")
+			(uuid "247fcea6-8162-51f4-a319-fe503e4528d2")
 		)
 		(instances
 			(project "PID_Board_Mini"
@@ -15079,7 +15679,7 @@
 			(width 0)
 			(type default)
 		)
-		(uuid "6ffff0cf-9142-5132-bcf6-67d84cda7cfa")
+		(uuid "5743e40d-c886-5a63-a0ec-0742124787ce")
 	)
 	(label "NRST"
 		(at 238.76 227.33 180)
@@ -15089,7 +15689,7 @@
 			)
 			(justify right bottom)
 		)
-		(uuid "55cf1d61-0f23-51b8-ba71-990d59d659b8")
+		(uuid "4e27bd85-620b-5daf-ab8b-890ae3bf4b38")
 	)
 	(text "M3 holes, 30.5 x 30.5"
 		(exclude_from_sim no)
@@ -15101,7 +15701,7 @@
 			)
 			(justify left bottom)
 		)
-		(uuid "be230766-5251-511f-aebb-d7a0e6a7549f")
+		(uuid "570b6f07-c363-545a-bd31-4fdaefe660e6")
 	)
 	(symbol
 		(lib_id "Mechanical:MountingHole")

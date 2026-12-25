@@ -297,11 +297,11 @@ def root_sheet(sh, root_uuid):
     X, Y = 121.92, 91.44
     sh.text("MCU: STM32G431CBT6 (170 MHz, FPU, USB DFU)", 86.36, 40.64, 1.8)
     t = sh.place("MCU_ST_STM32G4", "STM32G431CBTx", "U1", "STM32G431CBT6", FP["LQFP48"], X, Y, 0, ref_xy=(X - 12.7, Y - 43.18), val_xy=(X + 15.24, Y - 43.18))
-    pins = {"5": None, "6": None, "3": None, "4": None, "27": None, "32": None, "40": None, "41": None, "42": None,
+    pins = {"6": None, "3": None, "4": None, "27": None, "32": None, "39": None, "40": None, "41": None, "46": None,
             "2": "LED", "7": "NRST", "8": "M1", "9": "M2", "22": "M3", "25": "M4",
             "10": "ADC_ROLL", "11": "VG", "28": "ADC_PITCH", "29": "ADC_YAW", "17": "VBAT_SENSE", "16": "ADC_CUR",
             "12": "IMU_CS", "13": "IMU_SCK", "14": "IMU_MISO", "15": "IMU_MOSI", "18": "IMU_INT", "26": "I_HOLD",
-            "30": "SDA_B", "31": "SCL_B", "39": "SCL_A", "46": "SDA_A", "43": "CRSF_TX", "44": "CRSF_RX", "45": "BOOT0",
+            "5": "SDA_B", "31": "SCL_B", "30": "SCL_A", "42": "SDA_A", "43": "CRSF_TX", "44": "CRSF_RX", "45": "BOOT0",
             "33": "USB_DM", "34": "USB_DP", "37": "SWDIO", "38": "SWCLK", "20": "+3V3"}
     for num, net in pins.items():
         sh.pin_net(t, "U1", num, net, stub=0 if net is None else 5.08)
@@ -387,6 +387,8 @@ def root_sheet(sh, root_uuid):
     sh.text("1 BAT-, 2 BAT+, 3-6 motors 1-4, 7 nc, 8 current", 111.76, 189.23, 1.3, False)
     for i in range(4):
         series(sh, "R", f"R{26 + i}", "100", FP["R"], 180.34, 162.56 + 8.89 * i, f"M{i + 1}", f"M{i + 1}_ESC")
+    for i in range(4):      # keep the motor lines low while the MCU is in reset or DFU
+        series(sh, "R", f"R{31 + i}", "10k", FP["R"], 137.16, 196.85 + 8.89 * i, f"M{i + 1}_ESC", "GND")
     series(sh, "R", "R30", "1k", FP["R"], 180.34, 198.12, "ESC_CUR", "ADC_CUR")
     cap(sh, 203.2, 201.93, "C33", "100nF", FP["C0402"], "ADC_CUR")
 
