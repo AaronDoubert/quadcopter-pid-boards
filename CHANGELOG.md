@@ -14,6 +14,16 @@ one in `PID_Board/`; older through-hole revisions are kept in `PID_Board/old_ver
 - **Conservative first-flight trimpot settings** and per-axis mixer scales (`sim/gains/`), checked with both variants flying the quad.
 - The original roll-axis model moved to `sim/legacy_roll_axis/`.
 
+## PID_Board_Mini (SMT, trimpots)
+
+### Rev A (2026-12-25): not built yet
+- **Size:** 50 x 50 mm, 4-layer, on 30.5 x 30.5 M3 holes. Only the ten trimpots are through-hole.
+- **Digital side:** one STM32G431 replaces the two ATtinys, the 74HC138 and the level shifters. LSM6DSV16X IMU and 5 V buck on the board. USB flashing.
+- **Analog side:** 4 quad op-amps instead of 7, 2 DACs instead of 5, no TL431 or VSET trim. Same gain per ohm as rev B, compared in ngspice.
+- **Integrators stay in reset until the MCU releases them.**
+- **Removed:** the unused yaw D stage, bench plants and loop jumpers. Each axis has an INJ pad for loop-gain tests instead.
+- Needs new firmware. Three DAC signals are negated; see `PID_Board_Mini/DESIGN.md`.
+
 ## PID_Board (through-hole)
 
 ### Rev B.1 (2026-10-26)

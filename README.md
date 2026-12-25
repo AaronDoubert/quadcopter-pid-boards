@@ -3,7 +3,18 @@
 Analog PID flight controller for a 5" quadcopter: roll, pitch and yaw loops built from op-amps and
 trimpots, fed by an MPU-6050 through a small ATtiny/DAC "shim", driving a 4in1 ESC. Designed in KiCad 10.
 
-## PID_Board rev B: compact through-hole board for the 5" frame (latest)
+## PID_Board_Mini rev A: 50 x 50 mm, SMT with real trimpots (latest)
+
+![PID_Board_Mini, 3D view](PID_Board_Mini/pcb_3d_render.png)
+
+The same analog PID on 13 % of the area: 4-layer, every part surface mount except the ten trimpots. One STM32G431 replaces both
+ATtinys, and the IMU and 5 V supply are on the board. **Not built yet, and it needs new firmware.**
+
+- [`PID_Board_Mini/README.md`](PID_Board_Mini/README.md): ordering, connections, trimpots, first power-up
+- [`PID_Board_Mini/DESIGN.md`](PID_Board_Mini/DESIGN.md): what changed and why, firmware contract, what was checked
+- [`PID_Board_Mini/fab/`](PID_Board_Mini/fab/): Gerbers, BOM, placement file
+
+## PID_Board rev B: compact through-hole board for the 5" frame
 
 ![PID_Board rev B, 3D view](PID_Board/pcb_3d_render.png)
 
@@ -58,6 +69,7 @@ The board twin plugs into the quad's controller slot, or runs on a bench harness
 ## Repository layout
 | Path | What |
 |---|---|
+| `PID_Board_Mini/` | 50 x 50 mm SMT board with trimpots, rev A (not built yet) |
 | `PID_Board/` | Through-hole board, rev B (current) |
 | `PID_Board/old_versions/` | Earlier through-hole revisions (v1, rev A: 250 x 100 mm bench layout) |
 | `PID_Board_SMT/` | SMT / digital-pot board |

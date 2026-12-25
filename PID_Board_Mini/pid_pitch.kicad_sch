@@ -1,0 +1,6732 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "1a6f5c50-deae-52ca-83e6-150fa41c1a20")
+	(paper "A3")
+	(title_block
+		(title "PID Pitch")
+		(date "2026-12-25")
+		(comment 1 "Analog PID quad flight controller")
+	)
+	(lib_symbols
+		(symbol "4xxx:4016"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at -7.62 8.89 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "4016"
+				(at -7.62 -8.89 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "http://www.ti.com/lit/ds/symlink/cd4016b.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Quad Analog Switches"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "CMOS SWITCH"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "DIP?14*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "4016_1_0"
+				(polyline
+					(pts
+						(xy -2.54 2.54) (xy 2.54 0) (xy -2.54 -2.54) (xy -2.54 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 0) (xy 2.54 2.54) (xy 2.54 -2.54) (xy -2.54 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -7.62 0 0)
+					(length 5.08)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 0 180)
+					(length 5.08)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 0 7.62 270)
+					(length 5.08)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "4016_2_0"
+				(polyline
+					(pts
+						(xy -2.54 2.54) (xy 2.54 0) (xy -2.54 -2.54) (xy -2.54 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 0) (xy 2.54 2.54) (xy 2.54 -2.54) (xy -2.54 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at 7.62 0 180)
+					(length 5.08)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 0 0)
+					(length 5.08)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 0 7.62 270)
+					(length 5.08)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "4016_3_0"
+				(polyline
+					(pts
+						(xy -2.54 2.54) (xy 2.54 0) (xy -2.54 -2.54) (xy -2.54 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 0) (xy 2.54 2.54) (xy 2.54 -2.54) (xy -2.54 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin input line
+					(at 0 7.62 270)
+					(length 5.08)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 0 0)
+					(length 5.08)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 0 180)
+					(length 5.08)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "4016_4_0"
+				(polyline
+					(pts
+						(xy -2.54 2.54) (xy 2.54 0) (xy -2.54 -2.54) (xy -2.54 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 0) (xy 2.54 2.54) (xy 2.54 -2.54) (xy -2.54 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at 7.62 0 180)
+					(length 5.08)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 0 0)
+					(length 5.08)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 0 7.62 270)
+					(length 5.08)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "4016_5_0"
+				(pin power_in line
+					(at 0 -12.7 90)
+					(length 5.08)
+					(name "VSS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 12.7 270)
+					(length 5.08)
+					(name "VDD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "4016_5_1"
+				(rectangle
+					(start -5.08 7.62)
+					(end 5.08 -7.62)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Amplifier_Operational:LM2902"
+			(pin_names
+				(offset 0.127)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "LM2902"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at -1.27 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "http://www.ti.com/lit/ds/symlink/lm2902-n.pdf"
+				(at 1.27 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Low-Power, Quad-Operational Amplifiers, DIP-14/SOIC-14/SSOP-14"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "quad opamp"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SOIC*3.9x8.7mm*P1.27mm* DIP*W7.62mm* TSSOP*4.4x5mm*P0.65mm* SSOP*5.3x6.2mm*P0.65mm* MSOP*3x3mm*P0.5mm*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "LM2902_1_1"
+				(polyline
+					(pts
+						(xy -5.08 5.08) (xy 5.08 0) (xy -5.08 -5.08) (xy -5.08 5.08)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin output line
+					(at 7.62 0 180)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -7.62 -2.54 0)
+					(length 2.54)
+					(name "-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -7.62 2.54 0)
+					(length 2.54)
+					(name "+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "LM2902_2_1"
+				(polyline
+					(pts
+						(xy -5.08 5.08) (xy 5.08 0) (xy -5.08 -5.08) (xy -5.08 5.08)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin input line
+					(at -7.62 2.54 0)
+					(length 2.54)
+					(name "+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -7.62 -2.54 0)
+					(length 2.54)
+					(name "-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 7.62 0 180)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "LM2902_3_1"
+				(polyline
+					(pts
+						(xy -5.08 5.08) (xy 5.08 0) (xy -5.08 -5.08) (xy -5.08 5.08)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin output line
+					(at 7.62 0 180)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -7.62 -2.54 0)
+					(length 2.54)
+					(name "-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -7.62 2.54 0)
+					(length 2.54)
+					(name "+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "LM2902_4_1"
+				(polyline
+					(pts
+						(xy -5.08 5.08) (xy 5.08 0) (xy -5.08 -5.08) (xy -5.08 5.08)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin input line
+					(at -7.62 2.54 0)
+					(length 2.54)
+					(name "+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -7.62 -2.54 0)
+					(length 2.54)
+					(name "-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 7.62 0 180)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "LM2902_5_1"
+				(pin power_in line
+					(at -2.54 7.62 270)
+					(length 3.81)
+					(name "V+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -2.54 -7.62 90)
+					(length 3.81)
+					(name "V-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Connector:TestPoint"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.762)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "TP"
+				(at 0 6.858 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TestPoint"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "test point"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "test point tp"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Pin* Test*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TestPoint_0_1"
+				(circle
+					(center 0 3.302)
+					(radius 0.762)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "TestPoint_1_1"
+				(pin passive line
+					(at 0 0 90)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:C"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0.635 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "C"
+				(at 0.635 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0.9652 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Unpolarized capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "cap capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "C_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "C_0_1"
+				(polyline
+					(pts
+						(xy -2.032 0.762) (xy 2.032 0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 -0.762) (xy 2.032 -0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "C_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:R"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 2.032 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "R"
+				(at 0 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at -1.778 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "R res resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R_0_1"
+				(rectangle
+					(start -1.016 -2.54)
+					(end 1.016 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:R_Potentiometer_Trim"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "RV"
+				(at -4.445 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "R_Potentiometer_Trim"
+				(at -2.54 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Trim-potentiometer"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Device" "R"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Type" "POT"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Pins" "1=r0 2=wiper 3=r1"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "resistor variable trimpot trimmer"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Potentiometer*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "R_Potentiometer_Trim_0_1"
+				(rectangle
+					(start 1.016 2.54)
+					(end -1.016 -2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.524 0.762) (xy 1.524 -0.762)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 0) (xy 1.524 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_Potentiometer_Trim_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 1.27)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Diode:BAV99S"
+			(pin_names
+				(offset 0.0254)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "BAV99S"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Package_TO_SOT_SMD:SOT-363_SC-70-6"
+				(at 0 -12.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/BAV99_SER.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "High-speed switching diodes, dual series, SOT-363"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "Diode"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SOT?363*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "BAV99S_0_1"
+				(polyline
+					(pts
+						(xy -5.08 0) (xy 5.08 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -3.81 1.27) (xy -1.27 0) (xy -3.81 -1.27) (xy -3.81 1.27) (xy -3.81 1.27) (xy -3.81 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 -1.27) (xy -1.27 1.27) (xy -1.27 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 0)
+					(radius 0.254)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 1.27) (xy 3.81 0) (xy 1.27 -1.27) (xy 1.27 1.27) (xy 1.27 1.27) (xy 1.27 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.81 1.27) (xy 3.81 -1.27) (xy 3.81 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "BAV99S_1_1"
+				(polyline
+					(pts
+						(xy 6.35 0) (xy 7.62 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -7.62 0 0)
+					(length 2.54)
+					(name "A1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 0 180)
+					(length 2.54)
+					(name "K2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -5.08 90)
+					(length 2.54)
+					(name "K3A4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "BAV99S_2_1"
+				(polyline
+					(pts
+						(xy 6.35 0) (xy 7.62 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at 0 -5.08 90)
+					(length 2.54)
+					(name "K1A2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -7.62 0 0)
+					(length 2.54)
+					(name "A3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 0 180)
+					(length 2.54)
+					(name "K4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:+5VA"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "+5VA"
+				(at 0 3.556 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"+5VA\""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "+5VA_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54) (xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "+5VA_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:GND"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "GND"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "GND_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 -1.27) (xy 1.27 -1.27) (xy 0 -2.54) (xy -1.27 -1.27) (xy 0 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "GND_1_1"
+				(pin power_in line
+					(at 0 0 270)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(text "PITCH AXIS: angle loop + rate PID"
+		(exclude_from_sim no)
+		(at 20.32 22.86 0)
+		(effects
+			(font
+				(size 2.5 2.5)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "4d35bd0b-eba8-5e97-9517-d4cc5b1dba46")
+	)
+	(text "All voltages are relative to VG (2.5 V). The firmware sends minus the measured angle, so the angle stage gives minus the rate setpoint and ERR, P, I, D and U keep the rev B signs."
+		(exclude_from_sim no)
+		(at 20.32 29.21 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "f7dade80-ce90-50bb-b44e-000e2e0411fa")
+	)
+	(text "1  Rate error = SP - 0.909 gyro (U301A)"
+		(exclude_from_sim no)
+		(at 43.18 45.72 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "170ffd48-1348-5281-9353-972370bd4d99")
+	)
+	(symbol
+		(lib_id "Amplifier_Operational:LM2902")
+		(at 73.66 71.12 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "0df7c76f-8e83-5a24-ae0f-53f8254d608f")
+		(property "Reference" "U301"
+			(at 76.2 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TLV9004IPWR"
+			(at 76.2 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_SO:TSSOP-14_4.4x5mm_P0.65mm"
+			(at 73.66 71.12 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 73.66 71.12 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2058050"
+			(at 73.66 71.12 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ba9e79a8-28f7-55d2-9885-595268797016")
+		)
+		(pin "2"
+			(uuid "9fe2c64e-412b-5b78-a132-21f1daf351e3")
+		)
+		(pin "3"
+			(uuid "904c04f7-db8e-59bb-9138-e3360ea621c9")
+		)
+		(instances
+			(project "PID_Board_Mini"
+				(path "/109a10fe-fbbd-565a-a05e-4e72ce0b388f/becf60ec-35a2-5e3d-8385-bea259eb9ed1"
+					(reference "U301")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts (xy 66.04 68.58) (xy 63.5 68.58))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b9bbc289-20dc-5735-afa7-62777d625abd")
+	)
+	(global_label "VG"
+		(shape passive)
+		(at 63.5 68.58 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "0ffcdbaf-7897-506d-8ee9-c7f0a4943827")
+	)
+	(wire
+		(pts (xy 66.04 73.66) (xy 63.5 73.66))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "19efffe0-960a-55b3-b765-f889574eff20")
+	)
+	(wire
+		(pts (xy 81.28 71.12) (xy 83.82 71.12))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a244b97d-8a24-55da-a7ae-dff6551151bf")
+	)
+	(wire
+		(pts (xy 83.82 71.12) (xy 88.9 71.12))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d67e8ad8-c990-5a4e-ac82-dbac5df07033")
+	)
+	(wire
+		(pts (xy 88.9 71.12) (xy 96.52 71.12))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "99eec5c9-5d5e-5cc2-806a-481f3951fa47")
+	)
+	(junction
+		(at 88.9 71.12)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "084cfd10-2ce0-5814-b489-32a35ff8846a")
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 88.9 71.12 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "df4da57d-02f4-5f39-a0e2-d725b78e82c6")
+		(property "Reference" "TP301"
+			(at 90.17 64.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "ERR"
+			(at 88.9 73.66 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 88.9 71.12 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 88.9 71.12 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1b1ef075-6a8f-594a-90d2-d6498b494e1e")
+		)
+		(instances
+			(project "PID_Board_Mini"
+				(path "/109a10fe-fbbd-565a-a05e-4e72ce0b388f/becf60ec-35a2-5e3d-8385-bea259eb9ed1"
+					(reference "TP301")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(label "ERR"
+		(at 96.52 71.12 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6cf50e38-f4a8-5718-9c3a-f02dfc64720a")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 73.66 78.74 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "c180b4f1-1744-56ee-82cf-72f31aeeb138")
+		(property "Reference" "R304"
+			(at 73.66 76.2 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 73.66 81.28 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 73.66 78.74 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 73.66 78.74 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25744"
+			(at 73.66 78.74 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "336c55d3-7227-56a0-9b1d-89b03c32f557")
+		)
+		(pin "2"
+			(uuid "5c4fb856-c242-5d7b-beb1-f965181d8829")
+		)
+		(instances
+			(project "PID_Board_Mini"
+				(path "/109a10fe-fbbd-565a-a05e-4e72ce0b388f/becf60ec-35a2-5e3d-8385-bea259eb9ed1"
+					(reference "R304")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts (xy 63.5 78.74) (xy 69.85 78.74))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b3f568bd-5132-5e74-a600-af0ca11f8ae9")
+	)
+	(wire
+		(pts (xy 77.47 78.74) (xy 83.82 78.74))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "81b3a934-1112-5177-a0af-4c00a74d9e2a")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 57.15 73.66 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "1a4407cd-4840-5ecb-8723-808674fe14e8")
+		(property "Reference" "R301"
+			(at 57.15 71.12 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 57.15 76.2 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 57.15 73.66 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 57.15 73.66 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25744"
+			(at 57.15 73.66 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d187d18c-0054-57f3-baa1-32462ab0c9be")
+		)
+		(pin "2"
+			(uuid "6d9ad695-f197-5262-abe7-e37eb283b313")
+		)
+		(instances
+			(project "PID_Board_Mini"
+				(path "/109a10fe-fbbd-565a-a05e-4e72ce0b388f/becf60ec-35a2-5e3d-8385-bea259eb9ed1"
+					(reference "R301")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts (xy 60.96 73.66) (xy 63.5 73.66))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4db9163d-ecb7-518c-8411-b69c641ed771")
+	)
+	(wire
+		(pts (xy 53.34 73.66) (xy 50.8 73.66))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eca53504-2676-583b-9f6f-c6356c25ec03")
+	)
+	(global_label "PITCH_RATE_SP_N"
+		(shape passive)
+		(at 50.8 73.66 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "80afff12-a85f-5948-966c-0f44673cd6dd")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 57.15 86.36 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "8992928a-5c3e-5282-bfec-49b008a61032")
+		(property "Reference" "R302"
+			(at 57.15 83.82 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 57.15 88.9 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 57.15 86.36 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 57.15 86.36 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25744"
+			(at 57.15 86.36 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e1d0acdb-3885-5bbf-bf50-063ed33cc109")
+		)
+		(pin "2"
+			(uuid "8d8e6b1b-d018-5636-96c9-fd125d408591")
+		)
+		(instances
+			(project "PID_Board_Mini"
+				(path "/109a10fe-fbbd-565a-a05e-4e72ce0b388f/becf60ec-35a2-5e3d-8385-bea259eb9ed1"
+					(reference "R302")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts (xy 60.96 86.36) (xy 63.5 86.36))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f20577d2-163b-5654-9778-02f5b05c1c69")
+	)
+	(wire
+		(pts (xy 53.34 86.36) (xy 50.8 86.36))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d0ad84b2-6485-55d1-a035-7c9a415fbfb1")
+	)
+	(global_label "PITCH_RATE"
+		(shape passive)
+		(at 50.8 86.36 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "be17c565-00ac-5fc5-bf25-75eb573af7d2")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 57.15 99.06 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "579bfa0f-0540-540e-8f93-166e22a2e26d")
+		(property "Reference" "R303"
+			(at 57.15 96.52 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 57.15 101.6 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 57.15 99.06 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 57.15 99.06 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25744"
+			(at 57.15 99.06 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "02085f2b-3973-5ed8-a8b0-b1a3444b877b")
+		)
+		(pin "2"
+			(uuid "3c977c7d-9213-5311-95be-0f24aed5fcc7")
+		)
+		(instances
+			(project "PID_Board_Mini"
+				(path "/109a10fe-fbbd-565a-a05e-4e72ce0b388f/becf60ec-35a2-5e3d-8385-bea259eb9ed1"
+					(reference "R303")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts (xy 60.96 99.06) (xy 63.5 99.06))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a68cf0e8-1277-5497-9091-2fcf554c0691")
+	)
+	(wire
+		(pts (xy 53.34 99.06) (xy 50.8 99.06))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2503b383-70ad-53af-a2f7-67aeee09522c")
+	)
+	(label "INJ"
+		(at 50.8 99.06 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "339f0b08-b84c-578b-97bb-de851a5bd3cb")
+	)
+	(wire
+		(pts (xy 63.5 73.66) (xy 63.5 78.74))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "29f60963-a7d2-5cc1-ae2f-09af7b2ff49c")
+	)
+	(wire
+		(pts (xy 63.5 78.74) (xy 63.5 86.36))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e4167b43-5d78-574a-aab3-7ba901e43b3d")
+	)
+	(wire
+		(pts (xy 63.5 86.36) (xy 63.5 99.06))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "be9a0aab-6ed4-52dd-a2e5-da9bb8183491")
+	)
+	(junction
+		(at 63.5 73.66)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7f9847e0-1b00-5646-a9c4-49a634bfa42b")
+	)
+	(junction
+		(at 63.5 78.74)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f459c3d9-b2ef-540b-8579-f25f15755e9c")
+	)
+	(junction
+		(at 63.5 86.36)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2e1e23ef-bf66-53af-b4b5-32cb9f9d252b")
+	)
+	(wire
+		(pts (xy 83.82 71.12) (xy 83.82 78.74))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f42345cf-12a3-53a8-9552-afa9bd2cf0d7")
+	)
+	(junction
+		(at 83.82 71.12)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "bef971ab-5346-57ae-9837-fb161cc0f40b")
+	)
+	(text "2  P (U301B)"
+		(exclude_from_sim no)
+		(at 134.62 45.72 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "01a9aaa8-b6bf-5176-b869-094f8bb84954")
+	)
+	(symbol
+		(lib_id "Amplifier_Operational:LM2902")
+		(at 165.1 71.12 0)
+		(unit 2)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "252f3751-7dca-5d6f-9488-ec408776186e")
+		(property "Reference" "U301"
+			(at 167.64 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TLV9004IPWR"
+			(at 167.64 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_SO:TSSOP-14_4.4x5mm_P0.65mm"
+			(at 165.1 71.12 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 165.1 71.12 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2058050"
+			(at 165.1 71.12 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "5"
+			(uuid "ac6075d7-a9a2-54f2-8938-bb547f87ec79")
+		)
+		(pin "6"
+			(uuid "58352b49-9245-57e5-9a12-8843020394c4")
+		)
+		(pin "7"
+			(uuid "93e25c87-e212-5284-aed8-7ad63c005bbb")
+		)
+		(instances
+			(project "PID_Board_Mini"
+				(path "/109a10fe-fbbd-565a-a05e-4e72ce0b388f/becf60ec-35a2-5e3d-8385-bea259eb9ed1"
+					(reference "U301")
+					(unit 2)
+				)
+			)
+		)
+	)
+	(wire
+		(pts (xy 157.48 68.58) (xy 154.94 68.58))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "135d1741-1f2f-562a-9a97-d136758cc067")
+	)
+	(global_label "VG"
+		(shape passive)
+		(at 154.94 68.58 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "8338d720-5a36-57c8-bd46-082b164a9e63")
+	)
+	(wire
+		(pts (xy 157.48 73.66) (xy 154.94 73.66))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ba4dc70d-7394-5b2c-9732-7f33b0f61154")
+	)
+	(wire
+		(pts (xy 172.72 71.12) (xy 175.26 71.12))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0ef67803-70f2-5ab0-b55d-df0178201e66")
+	)
+	(wire
+		(pts (xy 175.26 71.12) (xy 180.34 71.12))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "210a2929-a78f-5787-8cc4-ce440ed3e579")
+	)
+	(wire
+		(pts (xy 180.34 71.12) (xy 187.96 71.12))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "df88c183-6324-5ae3-9040-e5ebbf30509b")
+	)
+	(junction
+		(at 180.34 71.12)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d3001f06-1cc0-5859-8d16-81e6acb902bc")
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 180.34 71.12 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "62c06783-2fbc-5659-a492-a29f5100b696")
+		(property "Reference" "TP302"
+			(at 181.61 64.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "P_OUT"
+			(at 180.34 73.66 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 180.34 71.12 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 180.34 71.12 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "43b7e406-2c04-5031-81eb-a24fa1781470")
+		)
+		(instances
+			(project "PID_Board_Mini"
+				(path "/109a10fe-fbbd-565a-a05e-4e72ce0b388f/becf60ec-35a2-5e3d-8385-bea259eb9ed1"
+					(reference "TP302")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(label "P_OUT"
+		(at 187.96 71.12 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b67f0305-653d-5b38-8ae9-307d1bf50a6f")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 160.02 78.74 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "8140e7e7-d7ec-529d-af21-836656045ba9")
+		(property "Reference" "R306"
+			(at 160.02 76.2 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "4.7k"
+			(at 160.02 81.28 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 160.02 78.74 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 160.02 78.74 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25900"
+			(at 160.02 78.74 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "33bb32e5-da76-5a97-89ea-0e6d8400c202")
+		)
+		(pin "2"
+			(uuid "e47cb106-fc45-5beb-941b-0e5d77db2cce")
+		)
+		(instances
+			(project "PID_Board_Mini"
+				(path "/109a10fe-fbbd-565a-a05e-4e72ce0b388f/becf60ec-35a2-5e3d-8385-bea259eb9ed1"
+					(reference "R306")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts (xy 154.94 78.74) (xy 156.21 78.74))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6b956cf3-b633-537e-be91-92d1cfd62f64")
+	)
+	(symbol
+		(lib_id "Device:R_Potentiometer_Trim")
+		(at 170.18 78.74 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "6e8bfe51-b98a-5ade-8370-5afa2617ade2")
+		(property "Reference" "RV301"
+			(at 170.18 81.91 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100k"
+			(at 170.18 84.45 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Potentiometer_THT:Potentiometer_Bourns_3266W_Vertical"
+			(at 170.18 78.74 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 170.18 78.74 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "Kp = (4.7k + R) / 47k"
+			(at 170.18 78.74 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C118925"
+			(at 170.18 78.74 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bb49a46a-8414-5cc2-ac71-fb3f8decc6c1")
+		)
+		(pin "2"
+			(uuid "3a6afeac-75df-5cef-aad5-1d7139e8e33e")
+		)
+		(pin "3"
+			(uuid "af2629a7-be42-54c5-b1d9-83ac192ec327")
+		)
+		(instances
+			(project "PID_Board_Mini"
+				(path "/109a10fe-fbbd-565a-a05e-4e72ce0b388f/becf60ec-35a2-5e3d-8385-bea259eb9ed1"
+					(reference "RV301")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts (xy 170.18 74.93) (xy 173.99 74.93))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a0bd045d-977c-5511-a2d8-55687a7fd1d0")
+	)
+	(wire
+		(pts (xy 173.99 74.93) (xy 173.99 78.74))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f6ee6ed8-8b48-5ece-9b70-642714da85d4")
+	)
+	(junction
+		(at 173.99 78.74)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e9fc3252-67ee-55fa-9d36-0aac1cec86db")
+	)
+	(wire
+		(pts (xy 163.83 78.74) (xy 166.37 78.74))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "db90d63e-c653-57cf-ab9c-d3463aa34449")
+	)
+	(wire
+		(pts (xy 173.99 78.74) (xy 175.26 78.74))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5cb4cb48-eb18-53c6-a564-6f79e9249203")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 148.59 73.66 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "56c57bc4-8697-559d-a8a5-e093f10b8369")
+		(property "Reference" "R305"
+			(at 148.59 71.12 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "47k"
+			(at 148.59 76.2 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 148.59 73.66 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 148.59 73.66 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25792"
+			(at 148.59 73.66 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9512a66c-15a7-5f9a-9a9c-c04584f66087")
+		)
+		(pin "2"
+			(uuid "13ce8888-a818-5acc-8f7a-1627cdb4f3b0")
+		)
+		(instances
+			(project "PID_Board_Mini"
+				(path "/109a10fe-fbbd-565a-a05e-4e72ce0b388f/becf60ec-35a2-5e3d-8385-bea259eb9ed1"
+					(reference "R305")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts (xy 152.4 73.66) (xy 154.94 73.66))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "725fe3e6-62f2-5078-8088-c3b30488ba95")
+	)
+	(wire
+		(pts (xy 144.78 73.66) (xy 142.24 73.66))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8130c0fa-4218-5a77-92a7-df22a7493d04")
+	)
+	(label "ERR"
+		(at 142.24 73.66 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "f48aa90e-b4f6-51b2-bec9-78c01c78a8b4")
+	)
+	(wire
+		(pts (xy 154.94 73.66) (xy 154.94 78.74))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b5be5d95-8a80-5cc6-b489-4d70034dd2e4")
+	)
+	(junction
+		(at 154.94 73.66)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f3904412-9564-53d6-900f-66bebaea18cc")
+	)
+	(wire
+		(pts (xy 175.26 71.12) (xy 175.26 78.74))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "87c292d8-7a01-5767-878e-d8b82ebb8f16")
+	)
+	(junction
+		(at 175.26 71.12)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "58055c65-691d-598c-b96e-34eba5236b5f")
+	)
+	(text "3  Leaky I + clamp + reset (U301C)"
+		(exclude_from_sim no)
+		(at 231.14 45.72 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "f0b5abf9-4597-59e4-bef9-ea5a7feea1e4")
+	)
+	(symbol
+		(lib_id "Amplifier_Operational:LM2902")
+		(at 261.62 71.12 0)
+		(unit 3)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "045bff28-1f54-5081-9aac-f079620d2d5f")
+		(property "Reference" "U301"
+			(at 264.16 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TLV9004IPWR"
+			(at 264.16 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_SO:TSSOP-14_4.4x5mm_P0.65mm"
+			(at 261.62 71.12 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 261.62 71.12 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2058050"
+			(at 261.62 71.12 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "8"
+			(uuid "ad563963-4d19-5136-8d3a-b6acb51c9e22")
+		)
+		(pin "9"
+			(uuid "f48443e6-8a42-5279-b447-1048dd6fd9b5")
+		)
+		(pin "10"
+			(uuid "68c8dd2d-1190-5b8b-a959-bb7cc978aaba")
+		)
+		(instances
+			(project "PID_Board_Mini"
+				(path "/109a10fe-fbbd-565a-a05e-4e72ce0b388f/becf60ec-35a2-5e3d-8385-bea259eb9ed1"
+					(reference "U301")
+					(unit 3)
+				)
+			)
+		)
+	)
+	(wire
+		(pts (xy 254 68.58) (xy 251.46 68.58))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b6e9b2bd-0a5f-5c78-bbb6-606e5a20c6bc")
+	)
+	(global_label "VG"
+		(shape passive)
+		(at 251.46 68.58 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "3625df07-cc19-59d4-8997-7f97ed35aa55")
+	)
+	(wire
+		(pts (xy 254 73.66) (xy 251.46 73.66))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f82e40a8-1440-585f-9a26-49377b574d96")
+	)
+	(wire
+		(pts (xy 269.24 71.12) (xy 271.78 71.12))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "575328aa-e5c7-5b7b-a42e-da8dcb9d3961")
+	)
+	(wire
+		(pts (xy 271.78 71.12) (xy 276.86 71.12))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c3f41486-4458-5418-b26d-2f000f165f80")
+	)
+	(wire
+		(pts (xy 276.86 71.12) (xy 284.48 71.12))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8737e18e-3da6-52e6-8601-4833231f7119")
+	)
+	(junction
+		(at 276.86 71.12)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f34d2f61-42a1-5b32-9f82-bfb5def75a91")
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 276.86 71.12 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "8ff8b229-82bd-5255-94ba-545586108011")
+		(property "Reference" "TP303"
+			(at 278.13 64.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "I_OUT"
+			(at 276.86 73.66 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 276.86 71.12 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 276.86 71.12 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e1d25c85-cb52-52b9-bf58-83f82850e198")
+		)
+		(instances
+			(project "PID_Board_Mini"
+				(path "/109a10fe-fbbd-565a-a05e-4e72ce0b388f/becf60ec-35a2-5e3d-8385-bea259eb9ed1"
+					(reference "TP303")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(label "I_OUT"
+		(at 284.48 71.12 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0d8990fb-3fa0-53ca-a710-51ceac41bdbf")
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 261.62 78.74 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "05fb099f-80ad-523f-9cf2-e91122248f68")
+		(property "Reference" "C301"
+			(at 261.62 74.93 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1uF X7R"
+			(at 261.62 82.55 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(at 261.62 78.74 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 261.62 78.74 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C91185"
+			(at 261.62 78.74 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7928d978-445f-55e2-9a92-3277341c061e")
+		)
+		(pin "2"
+			(uuid "72fb0056-1b87-57b7-97a1-ef0e116e7d08")
+		)
+		(instances
+			(project "PID_Board_Mini"
+				(path "/109a10fe-fbbd-565a-a05e-4e72ce0b388f/becf60ec-35a2-5e3d-8385-bea259eb9ed1"
+					(reference "C301")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts (xy 251.46 78.74) (xy 257.81 78.74))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "958c10e6-ca7a-5563-8a32-6715d0a48bbd")
+	)
+	(wire
+		(pts (xy 265.43 78.74) (xy 271.78 78.74))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d8953906-b76c-5cb1-9849-c12bc0b10f5b")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 261.62 91.44 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "646c3049-9c08-5454-8452-38b229cd101a")
+		(property "Reference" "R308"
+			(at 261.62 88.9 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1M"
+			(at 261.62 93.98 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 261.62 91.44 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 261.62 91.44 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C26083"
+			(at 261.62 91.44 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f4dbf4b5-9ffd-5bca-872f-a06c32515cd1")
+		)
+		(pin "2"
+			(uuid "db357631-3596-5dd2-83b9-6dccef76b794")
+		)
+		(instances
+			(project "PID_Board_Mini"
+				(path "/109a10fe-fbbd-565a-a05e-4e72ce0b388f/becf60ec-35a2-5e3d-8385-bea259eb9ed1"
+					(reference "R308")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts (xy 251.46 91.44) (xy 257.81 91.44))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f2d2e49c-ba40-5bbd-8f2a-31344ef9786f")
+	)
+	(wire
+		(pts (xy 265.43 91.44) (xy 271.78 91.44))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "40e739e2-3843-5dd5-8be2-2294658a6bff")
+	)
+	(symbol
+		(lib_id "Diode:BAV99S")
+		(at 261.62 104.14 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "db56e401-3d81-50af-85b2-35e59c5f249e")
+		(property "Reference" "D301"
+			(at 261.62 101.6 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "BAV99S"
+			(at 261.62 106.68 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-363_SC-70-6"
+			(at 261.62 104.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 261.62 104.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C68987"
+			(at 261.62 104.14 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d11cc6c2-ac8d-5f4b-b895-93f4ff865aca")
+		)
+		(pin "2"
+			(uuid "5309372b-5d51-5597-aa28-49209934d881")
+		)
+		(pin "6"
+			(uuid "ee50f1bc-cdd8-598f-ba3b-cc7babb42367")
+		)
+		(instances
+			(project "PID_Board_Mini"
+				(path "/109a10fe-fbbd-565a-a05e-4e72ce0b388f/becf60ec-35a2-5e3d-8385-bea259eb9ed1"
+					(reference "D301")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(no_connect
+		(at 261.62 109.22)
+		(uuid "738e73fc-9188-5cc3-ba67-8ae5ad4e0998")
+	)
+	(wire
+		(pts (xy 251.46 104.14) (xy 254 104.14))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c0ea85a0-5a86-5c3e-b1dc-6f6517a48eea")
+	)
+	(wire
+		(pts (xy 269.24 104.14) (xy 271.78 104.14))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5c171bd3-3b23-59b6-ab05-2c9ee1f86b73")
+	)
+	(symbol
+		(lib_id "Diode:BAV99S")
+		(at 261.62 116.84 180)
+		(unit 2)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "7f5ae20b-9166-51cd-887c-47ac27211f90")
+		(property "Reference" "D301"
+			(at 261.62 119.38 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "BAV99S"
+			(at 261.62 119.38 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-363_SC-70-6"
+			(at 261.62 116.84 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 261.62 116.84 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C68987"
+			(at 261.62 116.84 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "a8741fdb-89d4-5f5b-942b-dbd0920fac44")
+		)
+		(pin "4"
+			(uuid "9333f1c1-f50e-5761-af7b-c5c1858e0d16")
+		)
+		(pin "5"
+			(uuid "42d2391a-9971-5071-a815-7abcdc7f3706")
+		)
+		(instances
+			(project "PID_Board_Mini"
+				(path "/109a10fe-fbbd-565a-a05e-4e72ce0b388f/becf60ec-35a2-5e3d-8385-bea259eb9ed1"
+					(reference "D301")
+					(unit 2)
+				)
+			)
+		)
+	)
+	(no_connect
+		(at 261.62 111.76)
+		(uuid "3c2370ad-9b22-5e79-90cf-2b4d3736812d")
+	)
+	(wire
+		(pts (xy 251.46 116.84) (xy 254 116.84))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f17258d4-eb63-5330-8f85-eecdc187a2d7")
+	)
+	(wire
+		(pts (xy 269.24 116.84) (xy 271.78 116.84))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4aae0efd-ee0b-5b82-a100-be7b4d253a33")
+	)
+	(symbol
+		(lib_id "4xxx:4016")
+		(at 261.62 137.16 0)
+		(unit 2)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "80344c5c-7567-5980-bba1-fa75e735f788")
+		(property "Reference" "U5"
+			(at 259.08 140.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "74HC4066PW"
+			(at 261.62 142.88 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_SO:TSSOP-14_4.4x5mm_P0.65mm"
+			(at 261.62 137.16 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 261.62 137.16 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "integrator reset"
+			(at 261.62 137.16 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2651899"
+			(at 261.62 137.16 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "413e9c15-3947-5b3f-8fac-b70a5b8ac3ec")
+		)
+		(pin "4"
+			(uuid "20e1c6d5-8340-5761-a416-c86a008551d7")
+		)
+		(pin "5"
+			(uuid "7b634db9-8502-59b5-8049-dfa8f55f0654")
+		)
+		(instances
+			(project "PID_Board_Mini"
+				(path "/109a10fe-fbbd-565a-a05e-4e72ce0b388f/becf60ec-35a2-5e3d-8385-bea259eb9ed1"
+					(reference "U5")
+					(unit 2)
+				)
+			)
+		)
+	)
+	(wire
+		(pts (xy 251.46 137.16) (xy 254 137.16))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5f7fe2de-0408-5ae4-8516-4e4ff5c4c977")
+	)
+	(wire
+		(pts (xy 269.24 137.16) (xy 271.78 137.16))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a17be7b2-7a84-5f01-9288-7129b1e1107e")
+	)
+	(global_label "I_HOLD"
+		(shape passive)
+		(at 261.62 129.54 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "4c615065-a9b2-5d72-b6de-41eb1d0fd6d7")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 234.95 73.66 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "dc4ecdaa-29d4-5e24-8b6e-1598a1314ef9")
+		(property "Reference" "R307"
+			(at 234.95 71.12 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "33k"
+			(at 234.95 76.2 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 234.95 73.66 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 234.95 73.66 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25779"
+			(at 234.95 73.66 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8d86dcd2-0c83-5b5c-9393-d6b3cfabf8a1")
+		)
+		(pin "2"
+			(uuid "a446b244-132a-5c4c-aef8-0de14d3e0811")
+		)
+		(instances
+			(project "PID_Board_Mini"
+				(path "/109a10fe-fbbd-565a-a05e-4e72ce0b388f/becf60ec-35a2-5e3d-8385-bea259eb9ed1"
+					(reference "R307")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R_Potentiometer_Trim")
+		(at 245.11 73.66 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "d1c2c5b7-b824-5dca-9b8a-e43b2493b131")
+		(property "Reference" "RV302"
+			(at 245.11 76.83 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100k"
+			(at 245.11 79.38 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Potentiometer_THT:Potentiometer_Bourns_3266W_Vertical"
+			(at 245.11 73.66 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 245.11 73.66 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "Ki = 1 / ((33k + R) x 1 uF)"
+			(at 245.11 73.66 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C118925"
+			(at 245.11 73.66 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b1042389-79ea-5086-98ee-a030036001f9")
+		)
+		(pin "2"
+			(uuid "b050249d-e4fd-58e4-aa81-a47c42c4d837")
+		)
+		(pin "3"
+			(uuid "b7df75c0-fa60-5772-98b8-9205359d336d")
+		)
+		(instances
+			(project "PID_Board_Mini"
+				(path "/109a10fe-fbbd-565a-a05e-4e72ce0b388f/becf60ec-35a2-5e3d-8385-bea259eb9ed1"
+					(reference "RV302")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts (xy 245.11 69.85) (xy 248.92 69.85))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "35d4bbc5-425d-5755-8839-a9bacc2b0f1f")
+	)
+	(wire
+		(pts (xy 248.92 69.85) (xy 248.92 73.66))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bd287949-0907-5cd1-a282-fc34e29bc0e1")
+	)
+	(junction
+		(at 248.92 73.66)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "44fedc44-6f79-5291-b154-eaad90347483")
+	)
+	(wire
+		(pts (xy 238.76 73.66) (xy 241.3 73.66))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9e9f0296-0193-531b-b748-a10f5dbba52a")
+	)
+	(wire
+		(pts (xy 248.92 73.66) (xy 251.46 73.66))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3b2fc77d-5b41-5c0c-b870-b1cbabcfe989")
+	)
+	(wire
+		(pts (xy 231.14 73.66) (xy 228.6 73.66))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "135539fd-c146-542f-8e6c-95700ed29144")
+	)
+	(label "ERR"
+		(at 228.6 73.66 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "a8818ad6-927e-5bb8-8294-3ce3926df2bd")
+	)
+	(wire
+		(pts (xy 251.46 73.66) (xy 251.46 78.74))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "150fb7d4-9c9d-58fc-8ef1-8d97f5a7e200")
+	)
+	(wire
+		(pts (xy 251.46 78.74) (xy 251.46 91.44))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "361b8be2-7c19-58cd-8711-950a498ba1c2")
+	)
+	(wire
+		(pts (xy 251.46 91.44) (xy 251.46 104.14))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4572097c-4631-55c7-86c5-ba7053c20a2b")
+	)
+	(wire
+		(pts (xy 251.46 104.14) (xy 251.46 116.84))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4dad27ee-a83d-5708-998f-b0cea54a3eb9")
+	)
+	(wire
+		(pts (xy 251.46 116.84) (xy 251.46 137.16))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "abbe02ff-6e2f-5b2c-aa77-29d4175f5a02")
+	)
+	(junction
+		(at 251.46 73.66)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "52f2198c-6803-54dd-961a-a1fe3c451321")
+	)
+	(junction
+		(at 251.46 78.74)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5534bcab-1d6b-5b72-943e-f3213412b819")
+	)
+	(junction
+		(at 251.46 91.44)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "628406ed-6e74-5fc4-bf23-6317f47d50cb")
+	)
+	(junction
+		(at 251.46 104.14)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "171518c1-0253-5ad2-89ba-55bba4cef4ff")
+	)
+	(junction
+		(at 251.46 116.84)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "996a89f3-8e1e-5110-8932-e995c01da8f5")
+	)
+	(wire
+		(pts (xy 271.78 71.12) (xy 271.78 78.74))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ea06276c-714c-5ba9-a72d-1286f506f392")
+	)
+	(wire
+		(pts (xy 271.78 78.74) (xy 271.78 91.44))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "23badda1-5798-51d1-8ace-26ca0d7dee9a")
+	)
+	(wire
+		(pts (xy 271.78 91.44) (xy 271.78 104.14))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "93fbc75f-cdfb-5439-9a73-b68047632268")
+	)
+	(wire
+		(pts (xy 271.78 104.14) (xy 271.78 116.84))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bf790532-be5b-5b1b-abf3-2df667a22e1b")
+	)
+	(wire
+		(pts (xy 271.78 116.84) (xy 271.78 137.16))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4f20cebd-c269-5d21-864e-88ac3e599407")
+	)
+	(junction
+		(at 271.78 71.12)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d5f652c5-43c7-5586-a184-3a48961853f3")
+	)
+	(junction
+		(at 271.78 78.74)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fde48ca9-e2c1-5fde-8bff-715fbaefd64b")
+	)
+	(junction
+		(at 271.78 91.44)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "17587122-fef5-576d-a085-26fe2caac7b3")
+	)
+	(junction
+		(at 271.78 104.14)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2ca72bd9-01c3-5099-8767-0a322fe83a6a")
+	)
+	(junction
+		(at 271.78 116.84)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2fef4982-cff5-56d4-ae37-e5324689ba35")
+	)
+	(text "4  Filtered D (U301D)"
+		(exclude_from_sim no)
+		(at 322.58 45.72 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "175eea4f-8647-528e-b1da-2967bbfc69e7")
+	)
+	(symbol
+		(lib_id "Amplifier_Operational:LM2902")
+		(at 353.06 71.12 0)
+		(unit 4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "35a4a3d0-87c0-572d-ae2a-17294a6c3784")
+		(property "Reference" "U301"
+			(at 355.6 63.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TLV9004IPWR"
+			(at 355.6 66.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_SO:TSSOP-14_4.4x5mm_P0.65mm"
+			(at 353.06 71.12 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 353.06 71.12 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2058050"
+			(at 353.06 71.12 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "12"
+			(uuid "4eeb7f8b-d917-5e77-952e-01db67820913")
+		)
+		(pin "13"
+			(uuid "9f55f311-e254-5572-bd61-b41c6935e8b4")
+		)
+		(pin "14"
+			(uuid "bc1838fb-6e2b-5f49-98dd-7e79ad50bab5")
+		)
+		(instances
+			(project "PID_Board_Mini"
+				(path "/109a10fe-fbbd-565a-a05e-4e72ce0b388f/becf60ec-35a2-5e3d-8385-bea259eb9ed1"
+					(reference "U301")
+					(unit 4)
+				)
+			)
+		)
+	)
+	(wire
+		(pts (xy 345.44 68.58) (xy 342.9 68.58))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e0aa2276-a1c5-5c75-818f-0799c30ff3f4")
+	)
+	(global_label "VG"
+		(shape passive)
+		(at 342.9 68.58 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "74ed0042-82fe-5787-88db-b080f360750e")
+	)
+	(wire
+		(pts (xy 345.44 73.66) (xy 342.9 73.66))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0192ad94-0c3d-51c2-a826-8721a8608025")
+	)
+	(wire
+		(pts (xy 360.68 71.12) (xy 363.22 71.12))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4600f85b-8bcf-541c-8166-90eb46dc5649")
+	)
+	(wire
+		(pts (xy 363.22 71.12) (xy 368.3 71.12))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7b3f59be-a144-5dee-b10b-d3a54d24cdf1")
+	)
+	(wire
+		(pts (xy 368.3 71.12) (xy 375.92 71.12))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6d18d879-54a1-5446-a4b2-f5b48f1a21ce")
+	)
+	(junction
+		(at 368.3 71.12)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6b7fb1f0-4320-5196-a485-d1f28f9f5330")
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 368.3 71.12 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "8aa14c06-edc8-5d5a-9a3d-4e351692fd0b")
+		(property "Reference" "TP304"
+			(at 369.57 64.77 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "D_OUT"
+			(at 368.3 73.66 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 368.3 71.12 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 368.3 71.12 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8e3a0051-5cce-5568-88dd-60dfa7d49ba4")
+		)
+		(instances
+			(project "PID_Board_Mini"
+				(path "/109a10fe-fbbd-565a-a05e-4e72ce0b388f/becf60ec-35a2-5e3d-8385-bea259eb9ed1"
+					(reference "TP304")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(label "D_OUT"
+		(at 375.92 71.12 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4fe25972-755b-55ce-a628-758adca5e74e")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 347.98 78.74 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "60d65845-565e-5d2d-889e-4ec30082f722")
+		(property "Reference" "R312"
+			(at 347.98 76.2 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "47k"
+			(at 347.98 81.28 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 347.98 78.74 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 347.98 78.74 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25792"
+			(at 347.98 78.74 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d5ca2d6d-9a3b-5c5f-a06e-d4dd5f753052")
+		)
+		(pin "2"
+			(uuid "2c179ad1-e71d-5efe-8fd9-52364acea672")
+		)
+		(instances
+			(project "PID_Board_Mini"
+				(path "/109a10fe-fbbd-565a-a05e-4e72ce0b388f/becf60ec-35a2-5e3d-8385-bea259eb9ed1"
+					(reference "R312")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts (xy 342.9 78.74) (xy 344.17 78.74))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e256391e-7fc3-5bfb-8751-74fd7e656f2e")
+	)
+	(symbol
+		(lib_id "Device:R_Potentiometer_Trim")
+		(at 358.14 78.74 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "4c098599-6b59-5b31-9817-3a368c19187a")
+		(property "Reference" "RV303"
+			(at 358.14 81.91 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100k"
+			(at 358.14 84.45 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Potentiometer_THT:Potentiometer_Bourns_3266W_Vertical"
+			(at 358.14 78.74 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 358.14 78.74 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "Kd = (47k + R) x 100 nF"
+			(at 358.14 78.74 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C118925"
+			(at 358.14 78.74 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0a4167f3-a88d-569e-a356-48ba96227e74")
+		)
+		(pin "2"
+			(uuid "783978ee-d011-5d80-b0bd-5f0ee9d5136b")
+		)
+		(pin "3"
+			(uuid "e746c963-d62c-5ba6-9bc6-5480f616900e")
+		)
+		(instances
+			(project "PID_Board_Mini"
+				(path "/109a10fe-fbbd-565a-a05e-4e72ce0b388f/becf60ec-35a2-5e3d-8385-bea259eb9ed1"
+					(reference "RV303")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts (xy 358.14 74.93) (xy 361.95 74.93))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a57b5a4d-cf2c-5802-aa1f-3eab21fc1f6c")
+	)
+	(wire
+		(pts (xy 361.95 74.93) (xy 361.95 78.74))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "caa09491-fd65-5e56-80bd-0ba900356764")
+	)
+	(junction
+		(at 361.95 78.74)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "cf38c7fe-effd-547c-88c4-c396e637b6a8")
+	)
+	(wire
+		(pts (xy 351.79 78.74) (xy 354.33 78.74))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "711880b0-5b5d-5d40-ab89-206aff42b585")
+	)
+	(wire
+		(pts (xy 361.95 78.74) (xy 363.22 78.74))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9d1cd45d-0ea1-5c32-bb73-96291f036b29")
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 353.06 101.6 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "a1dd819b-ffea-58bc-a41f-88fcada0f154")
+		(property "Reference" "C303"
+			(at 353.06 97.79 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10nF C0G"
+			(at 353.06 105.41 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 353.06 101.6 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 353.06 101.6 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C85973"
+			(at 353.06 101.6 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "23904843-d636-54f4-9be2-6c029ca330a7")
+		)
+		(pin "2"
+			(uuid "b807f8c3-4504-5f8a-a377-49fb8c9c06a4")
+		)
+		(instances
+			(project "PID_Board_Mini"
+				(path "/109a10fe-fbbd-565a-a05e-4e72ce0b388f/becf60ec-35a2-5e3d-8385-bea259eb9ed1"
+					(reference "C303")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts (xy 342.9 101.6) (xy 349.25 101.6))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bd7dadb9-3d5d-5bbe-972e-7f7315a458ce")
+	)
+	(wire
+		(pts (xy 356.87 101.6) (xy 363.22 101.6))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bff9f439-0c50-5d1d-93c6-2ce29526ff89")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 326.39 73.66 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "375ec5e5-5be4-5123-9798-9de04140a164")
+		(property "Reference" "R311"
+			(at 326.39 71.12 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "27k"
+			(at 326.39 76.2 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 326.39 73.66 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 326.39 73.66 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25771"
+			(at 326.39 73.66 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "467b7628-bb59-50cc-a195-bca23b300966")
+		)
+		(pin "2"
+			(uuid "f3cdcfb8-fe00-5e3b-a1a0-b98d6dc78d8f")
+		)
+		(instances
+			(project "PID_Board_Mini"
+				(path "/109a10fe-fbbd-565a-a05e-4e72ce0b388f/becf60ec-35a2-5e3d-8385-bea259eb9ed1"
+					(reference "R311")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 336.55 73.66 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "cbf7c54f-3d87-5f72-aaaa-602b524c0402")
+		(property "Reference" "C302"
+			(at 336.55 69.85 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "100nF X7R"
+			(at 336.55 77.47 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 336.55 73.66 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 336.55 73.66 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 336.55 73.66 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "22e85df6-bd18-5cdd-bd79-50a2cff585c3")
+		)
+		(pin "2"
+			(uuid "69c71261-432f-5d90-9665-bb1179c7ccb7")
+		)
+		(instances
+			(project "PID_Board_Mini"
+				(path "/109a10fe-fbbd-565a-a05e-4e72ce0b388f/becf60ec-35a2-5e3d-8385-bea259eb9ed1"
+					(reference "C302")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts (xy 330.2 73.66) (xy 332.74 73.66))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "78c9739d-289a-53c1-93a2-866afbaf54c0")
+	)
+	(wire
+		(pts (xy 340.36 73.66) (xy 342.9 73.66))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f8994dc1-b564-5442-a1c7-00e3c53fb700")
+	)
+	(wire
+		(pts (xy 322.58 73.66) (xy 320.04 73.66))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a9c036ca-f2df-5eaa-bb83-6f5100f82deb")
+	)
+	(label "ERR"
+		(at 320.04 73.66 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "4c87222f-f879-54eb-8a5c-775b5b4805f4")
+	)
+	(wire
+		(pts (xy 342.9 73.66) (xy 342.9 78.74))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ed0110b4-d637-515b-8d93-397a6b31aedf")
+	)
+	(wire
+		(pts (xy 342.9 78.74) (xy 342.9 101.6))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "678ab351-947b-5226-93ae-1a287c3185b9")
+	)
+	(junction
+		(at 342.9 73.66)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e555b753-5f72-5136-a883-01e01deb2bf0")
+	)
+	(junction
+		(at 342.9 78.74)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1198d876-cc38-5ae7-be0c-d2a6b79ed6b3")
+	)
+	(wire
+		(pts (xy 363.22 71.12) (xy 363.22 78.74))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2bde5b48-3b7f-5280-94dc-bce490352229")
+	)
+	(wire
+		(pts (xy 363.22 78.74) (xy 363.22 101.6))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "74de04e8-c547-5f6f-8ebd-4ac4037db4de")
+	)
+	(junction
+		(at 363.22 71.12)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3e39909a-cd49-5f2a-9b7e-ebd84589bc85")
+	)
+	(junction
+		(at 363.22 78.74)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ecb1a0a6-1fdc-5b0d-b5cd-c7dd41255017")
+	)
+	(text "5  Output summer -> U_PITCH (U202C)"
+		(exclude_from_sim no)
+		(at 43.18 170.18 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "478cf9df-c2c8-535a-8999-c0d30a932627")
+	)
+	(symbol
+		(lib_id "Amplifier_Operational:LM2902")
+		(at 73.66 195.58 0)
+		(unit 3)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "23cd6a75-b855-51a0-b914-e4eea047bf1e")
+		(property "Reference" "U202"
+			(at 76.2 187.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TLV9004IPWR"
+			(at 76.2 190.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_SO:TSSOP-14_4.4x5mm_P0.65mm"
+			(at 73.66 195.58 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 73.66 195.58 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2058050"
+			(at 73.66 195.58 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "8"
+			(uuid "a0ec3156-182b-5925-a35c-91d53ddf4852")
+		)
+		(pin "9"
+			(uuid "a3d9bfa7-9e0e-5f45-b4c7-12be38befa0b")
+		)
+		(pin "10"
+			(uuid "9bcd9b22-06ce-5884-baa1-a7da15243932")
+		)
+		(instances
+			(project "PID_Board_Mini"
+				(path "/109a10fe-fbbd-565a-a05e-4e72ce0b388f/becf60ec-35a2-5e3d-8385-bea259eb9ed1"
+					(reference "U202")
+					(unit 3)
+				)
+			)
+		)
+	)
+	(wire
+		(pts (xy 66.04 193.04) (xy 63.5 193.04))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4d4c86bf-f31b-5198-aea7-4e65f87581e8")
+	)
+	(global_label "VG"
+		(shape passive)
+		(at 63.5 193.04 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "b11eb15c-a589-512e-b235-faada3cdc685")
+	)
+	(wire
+		(pts (xy 66.04 198.12) (xy 63.5 198.12))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b9783e77-ed75-58fd-bba0-25ed8bb93b71")
+	)
+	(wire
+		(pts (xy 81.28 195.58) (xy 83.82 195.58))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9144005f-dd80-5a0a-83db-5196f5abebfb")
+	)
+	(wire
+		(pts (xy 83.82 195.58) (xy 88.9 195.58))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8cb82cd3-d0c2-52ba-a767-9fcec9f3a3c8")
+	)
+	(wire
+		(pts (xy 88.9 195.58) (xy 96.52 195.58))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0e28c2d5-9f27-52a8-9693-2bdeb29863d3")
+	)
+	(junction
+		(at 88.9 195.58)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3bb1916f-e41e-585b-84f4-6010caa90af8")
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 88.9 195.58 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "a6ec6162-f0cf-5d1f-ad0b-ee067070f43b")
+		(property "Reference" "TP305"
+			(at 90.17 189.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "U_PITCH"
+			(at 88.9 198.12 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 88.9 195.58 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 88.9 195.58 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "11d16b5c-eb8d-537c-9978-9d9381853c11")
+		)
+		(instances
+			(project "PID_Board_Mini"
+				(path "/109a10fe-fbbd-565a-a05e-4e72ce0b388f/becf60ec-35a2-5e3d-8385-bea259eb9ed1"
+					(reference "TP305")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "U_PITCH"
+		(shape passive)
+		(at 96.52 195.58 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "95a4ced2-8f40-5fda-86fe-674ccc995e11")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 73.66 203.2 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "47b7f303-d716-5308-a748-b77499510148")
+		(property "Reference" "R314"
+			(at 73.66 200.66 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 73.66 205.74 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 73.66 203.2 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 73.66 203.2 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25744"
+			(at 73.66 203.2 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4527e851-9d5e-581f-abfb-c01ada312051")
+		)
+		(pin "2"
+			(uuid "8a4d593d-5667-5ba9-aaf5-3d596326982e")
+		)
+		(instances
+			(project "PID_Board_Mini"
+				(path "/109a10fe-fbbd-565a-a05e-4e72ce0b388f/becf60ec-35a2-5e3d-8385-bea259eb9ed1"
+					(reference "R314")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts (xy 63.5 203.2) (xy 69.85 203.2))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3b0bc507-158d-54c2-a454-1c236e39094b")
+	)
+	(wire
+		(pts (xy 77.47 203.2) (xy 83.82 203.2))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "393291df-8133-5e90-861b-c0b28b31b58e")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 57.15 198.12 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "eef7cf78-7666-5708-bd84-bc0f4cfef4f7")
+		(property "Reference" "R309"
+			(at 57.15 195.58 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 57.15 200.66 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 57.15 198.12 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 57.15 198.12 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25744"
+			(at 57.15 198.12 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b08afe03-40e5-53a1-8961-0d1ea0ba78f5")
+		)
+		(pin "2"
+			(uuid "749f751b-de73-5f7b-8ced-6c2e4c2a2e97")
+		)
+		(instances
+			(project "PID_Board_Mini"
+				(path "/109a10fe-fbbd-565a-a05e-4e72ce0b388f/becf60ec-35a2-5e3d-8385-bea259eb9ed1"
+					(reference "R309")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts (xy 60.96 198.12) (xy 63.5 198.12))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e720e8a1-ce98-5718-ba2e-404cafa692fd")
+	)
+	(wire
+		(pts (xy 53.34 198.12) (xy 50.8 198.12))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4e215729-0fb1-53c6-a33b-4435b9303e18")
+	)
+	(label "P_OUT"
+		(at 50.8 198.12 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "dfd79e3c-0518-581b-8084-dce514756c1d")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 57.15 210.82 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "e29e007e-2e9e-5af7-8fdc-5c0270bf3889")
+		(property "Reference" "R310"
+			(at 57.15 208.28 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 57.15 213.36 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 57.15 210.82 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 57.15 210.82 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25744"
+			(at 57.15 210.82 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b25a0162-e1c1-5ec1-a2f3-1bf3c9b43d04")
+		)
+		(pin "2"
+			(uuid "e8da75c9-6d59-55e1-8262-0531aaf6e8a7")
+		)
+		(instances
+			(project "PID_Board_Mini"
+				(path "/109a10fe-fbbd-565a-a05e-4e72ce0b388f/becf60ec-35a2-5e3d-8385-bea259eb9ed1"
+					(reference "R310")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts (xy 60.96 210.82) (xy 63.5 210.82))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0418d367-e7f9-5766-8b5d-f87c6a5a5014")
+	)
+	(wire
+		(pts (xy 53.34 210.82) (xy 50.8 210.82))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a21a95e7-3b4a-5d8b-b0d4-432ca38a4be6")
+	)
+	(label "I_OUT"
+		(at 50.8 210.82 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "d08092e8-fffa-5708-9291-9c987709afcf")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 57.15 223.52 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "700319a6-b9d0-5117-8375-b59c62c2538c")
+		(property "Reference" "R313"
+			(at 57.15 220.98 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 57.15 226.06 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 57.15 223.52 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 57.15 223.52 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25744"
+			(at 57.15 223.52 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f5bcdbb1-e3e7-5898-84a4-79b391a945e7")
+		)
+		(pin "2"
+			(uuid "4f632d90-60b8-5eee-8a23-f8cd52bfc4ff")
+		)
+		(instances
+			(project "PID_Board_Mini"
+				(path "/109a10fe-fbbd-565a-a05e-4e72ce0b388f/becf60ec-35a2-5e3d-8385-bea259eb9ed1"
+					(reference "R313")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts (xy 60.96 223.52) (xy 63.5 223.52))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "020cbbdd-7edc-5f48-9da1-905610d14119")
+	)
+	(wire
+		(pts (xy 53.34 223.52) (xy 50.8 223.52))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7149fac7-41cf-567f-9c4d-38f6a624560a")
+	)
+	(label "D_OUT"
+		(at 50.8 223.52 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "5338d9eb-7725-5f77-85e1-9709ce913008")
+	)
+	(wire
+		(pts (xy 63.5 198.12) (xy 63.5 203.2))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f8a23978-e823-565c-bf30-b2eba1043a75")
+	)
+	(wire
+		(pts (xy 63.5 203.2) (xy 63.5 210.82))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f9b92dca-452d-5d29-a9be-c5867724689d")
+	)
+	(wire
+		(pts (xy 63.5 210.82) (xy 63.5 223.52))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0f49ac5d-a6dc-50f1-b654-bf6800262e2f")
+	)
+	(junction
+		(at 63.5 198.12)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4f4632d0-5571-5062-868e-18e3d5f05e02")
+	)
+	(junction
+		(at 63.5 203.2)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "cb10e5b5-520b-5ba3-b47f-837b5c71b749")
+	)
+	(junction
+		(at 63.5 210.82)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a22207fb-3a10-5e5f-b046-817a89c46270")
+	)
+	(wire
+		(pts (xy 83.82 195.58) (xy 83.82 203.2))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3fd383d1-3e78-5e57-af25-d6f540504f99")
+	)
+	(junction
+		(at 83.82 195.58)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d086e416-0789-5b70-a114-1b4505f8bfbd")
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 38.1 274.32 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "4d0cab09-a82a-59f2-880b-1ea413ed4d18")
+		(property "Reference" "TP306"
+			(at 43.18 273.05 270)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "INJ"
+			(at 38.1 276.86 270)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 38.1 274.32 270)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 38.1 274.32 270)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9664cad7-ad5f-5fb4-84b5-99127faff09d")
+		)
+		(instances
+			(project "PID_Board_Mini"
+				(path "/109a10fe-fbbd-565a-a05e-4e72ce0b388f/becf60ec-35a2-5e3d-8385-bea259eb9ed1"
+					(reference "TP306")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts (xy 38.1 274.32) (xy 35.56 274.32))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "060fdcc6-5a2e-524b-a38a-e37cce4ef556")
+	)
+	(label "INJ"
+		(at 35.56 274.32 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "935f7a12-40bf-5467-bf83-4cc917c54e1f")
+	)
+	(text "INJ: loop-gain test input. Drive it with the AD3 (AC coupled or centred on VG); it adds -1 x INJ to ERR. Leave open to fly."
+		(exclude_from_sim no)
+		(at 60.96 275.59 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "018ee6e6-22e2-5725-ae86-4f18f6b2f9d3")
+	)
+	(text "6  Angle P -> minus rate setpoint (U202D)"
+		(exclude_from_sim no)
+		(at 160.02 170.18 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "6ebb4b6e-333a-5f93-8dcf-69d5323fb01c")
+	)
+	(symbol
+		(lib_id "Amplifier_Operational:LM2902")
+		(at 190.5 195.58 0)
+		(unit 4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "d00b5586-c2ed-592d-ab70-d62b865e022c")
+		(property "Reference" "U202"
+			(at 193.04 187.96 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TLV9004IPWR"
+			(at 193.04 190.5 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_SO:TSSOP-14_4.4x5mm_P0.65mm"
+			(at 190.5 195.58 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 190.5 195.58 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2058050"
+			(at 190.5 195.58 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "12"
+			(uuid "5914573f-820a-5c7b-9653-7cbadd3980a6")
+		)
+		(pin "13"
+			(uuid "af468861-e21d-5887-8a2a-5ec9171373f1")
+		)
+		(pin "14"
+			(uuid "76efe691-d727-5689-902e-87dccdd39c49")
+		)
+		(instances
+			(project "PID_Board_Mini"
+				(path "/109a10fe-fbbd-565a-a05e-4e72ce0b388f/becf60ec-35a2-5e3d-8385-bea259eb9ed1"
+					(reference "U202")
+					(unit 4)
+				)
+			)
+		)
+	)
+	(wire
+		(pts (xy 182.88 193.04) (xy 180.34 193.04))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fcab917c-d5ba-5b2e-9610-1db32b166cee")
+	)
+	(global_label "VG"
+		(shape passive)
+		(at 180.34 193.04 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "fbe7a69f-05c7-5401-950b-4140112e65b8")
+	)
+	(wire
+		(pts (xy 182.88 198.12) (xy 180.34 198.12))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5a4fb6e0-8d58-5cdc-906c-8d1e15412b3e")
+	)
+	(wire
+		(pts (xy 198.12 195.58) (xy 200.66 195.58))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "531bc1e4-1755-59ef-be17-229f8e307543")
+	)
+	(wire
+		(pts (xy 200.66 195.58) (xy 205.74 195.58))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "421c3bc4-b42d-5398-becc-c1686a2b5cc8")
+	)
+	(wire
+		(pts (xy 205.74 195.58) (xy 213.36 195.58))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7fe25c9e-2826-578e-8282-8b58b497b640")
+	)
+	(junction
+		(at 205.74 195.58)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "0f8cefb3-fd14-5ce5-8423-9665c8ee3ebb")
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 205.74 195.58 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "6656c883-c4ee-56d2-a110-c1fa50d2f5e5")
+		(property "Reference" "TP307"
+			(at 207.01 189.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PITCH_RATE_SP_N"
+			(at 205.74 198.12 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 205.74 195.58 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 205.74 195.58 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c8ecbd18-a718-5e31-89ec-b8b61a4c954f")
+		)
+		(instances
+			(project "PID_Board_Mini"
+				(path "/109a10fe-fbbd-565a-a05e-4e72ce0b388f/becf60ec-35a2-5e3d-8385-bea259eb9ed1"
+					(reference "TP307")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "PITCH_RATE_SP_N"
+		(shape passive)
+		(at 213.36 195.58 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "f2148ac7-bbf5-5155-a25b-e38fb4c8cee5")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 185.42 203.2 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "36a3573b-2eb8-54be-a274-45ed8b3f3d6e")
+		(property "Reference" "R317"
+			(at 185.42 200.66 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "10k"
+			(at 185.42 205.74 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 185.42 203.2 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 185.42 203.2 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25744"
+			(at 185.42 203.2 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "43824eb0-c9f0-59a0-81ea-139af60c8f2c")
+		)
+		(pin "2"
+			(uuid "cf3abf80-fba8-5e67-a471-bbd23ec9e877")
+		)
+		(instances
+			(project "PID_Board_Mini"
+				(path "/109a10fe-fbbd-565a-a05e-4e72ce0b388f/becf60ec-35a2-5e3d-8385-bea259eb9ed1"
+					(reference "R317")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts (xy 180.34 203.2) (xy 181.61 203.2))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "682746aa-9558-51b0-88e2-90f9ddd2e429")
+	)
+	(symbol
+		(lib_id "Device:R_Potentiometer_Trim")
+		(at 195.58 203.2 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "5ba71a17-ec6e-5611-8d2a-9ea3f248ff27")
+		(property "Reference" "RV304"
+			(at 195.58 206.38 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "50k"
+			(at 195.58 208.91 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Potentiometer_THT:Potentiometer_Bourns_3266W_Vertical"
+			(at 195.58 203.2 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 195.58 203.2 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Function" "Go = (10k + R) / 20k (rev B scale)"
+			(at 195.58 203.2 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C124984"
+			(at 195.58 203.2 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9c5314d0-39c1-574d-b9e6-01805fcf5e00")
+		)
+		(pin "2"
+			(uuid "3c58258e-9708-5242-a539-e5dd333bb60e")
+		)
+		(pin "3"
+			(uuid "748ea064-0399-598f-a2c5-3b38539c91b5")
+		)
+		(instances
+			(project "PID_Board_Mini"
+				(path "/109a10fe-fbbd-565a-a05e-4e72ce0b388f/becf60ec-35a2-5e3d-8385-bea259eb9ed1"
+					(reference "RV304")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts (xy 195.58 199.39) (xy 199.39 199.39))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "82782e0a-33cc-580d-ad1a-60feb0bff012")
+	)
+	(wire
+		(pts (xy 199.39 199.39) (xy 199.39 203.2))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6ea67a56-171f-5dc4-8e8f-cfd42e31a80d")
+	)
+	(junction
+		(at 199.39 203.2)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "78865a24-74a4-5fc6-919b-a5a94ef034b2")
+	)
+	(wire
+		(pts (xy 189.23 203.2) (xy 191.77 203.2))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "136bcb66-1609-55e1-991f-e4b5a3f2a3bd")
+	)
+	(wire
+		(pts (xy 199.39 203.2) (xy 200.66 203.2))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aa74cacb-87ef-550b-95b4-af34be47c0c7")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 173.99 198.12 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "ff879581-d68c-5591-9e94-f1528157eb14")
+		(property "Reference" "R315"
+			(at 173.99 195.58 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "22k"
+			(at 173.99 200.66 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 173.99 198.12 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 173.99 198.12 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25768"
+			(at 173.99 198.12 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ead48659-813f-5df3-8ad8-f792b9b711f6")
+		)
+		(pin "2"
+			(uuid "76fa866c-bd5e-5fc3-8c21-570e3870a49d")
+		)
+		(instances
+			(project "PID_Board_Mini"
+				(path "/109a10fe-fbbd-565a-a05e-4e72ce0b388f/becf60ec-35a2-5e3d-8385-bea259eb9ed1"
+					(reference "R315")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts (xy 177.8 198.12) (xy 180.34 198.12))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1855e673-7ad9-5bba-91e5-d2d0a3d9c63c")
+	)
+	(wire
+		(pts (xy 170.18 198.12) (xy 167.64 198.12))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e3614652-9cf8-540d-bde4-9bbd22742e61")
+	)
+	(global_label "PITCH_CMD"
+		(shape passive)
+		(at 167.64 198.12 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "1fa62135-8b37-55ba-8437-06cb64423428")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 173.99 210.82 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "b9dfe169-6806-5279-9988-11eff113cbef")
+		(property "Reference" "R316"
+			(at 173.99 208.28 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "22k"
+			(at 173.99 213.36 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 173.99 210.82 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 173.99 210.82 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25768"
+			(at 173.99 210.82 90)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "530b2864-c7ee-5e30-a116-c74ff8e441c2")
+		)
+		(pin "2"
+			(uuid "b0a3ddbb-4ad1-5c54-b6c0-d69b00dcb508")
+		)
+		(instances
+			(project "PID_Board_Mini"
+				(path "/109a10fe-fbbd-565a-a05e-4e72ce0b388f/becf60ec-35a2-5e3d-8385-bea259eb9ed1"
+					(reference "R316")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts (xy 177.8 210.82) (xy 180.34 210.82))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c19e3878-7b63-5b15-9aa2-ef3dfab6b9ce")
+	)
+	(wire
+		(pts (xy 170.18 210.82) (xy 167.64 210.82))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f30a8b3e-b5f5-5d86-99b2-afc572acf6c8")
+	)
+	(global_label "PITCH_ANGLE_N"
+		(shape passive)
+		(at 167.64 210.82 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "42187adb-fa1f-579a-98cf-1208edb70502")
+	)
+	(wire
+		(pts (xy 180.34 198.12) (xy 180.34 203.2))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0ec5e5d3-45c8-5565-8f53-95aada031d2b")
+	)
+	(wire
+		(pts (xy 180.34 203.2) (xy 180.34 210.82))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eba48e6d-1446-5d12-9547-03cb6c74ab12")
+	)
+	(junction
+		(at 180.34 198.12)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "aa461957-1181-594f-ab4c-05502b01a986")
+	)
+	(junction
+		(at 180.34 203.2)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "adff33f2-c584-59ad-865e-1a292430379f")
+	)
+	(wire
+		(pts (xy 200.66 195.58) (xy 200.66 203.2))
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "44517df8-a5c7-5a93-90b5-ac97544c3a9b")
+	)
+	(junction
+		(at 200.66 195.58)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e4f87e61-224b-5a2a-94f8-60c583a41cba")
+	)
+	(text "Power + decoupling"
+		(exclude_from_sim no)
+		(at 279.4 180.34 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "93462a3d-5b06-5556-b5c4-d2cb89723f06")
+	)
+	(symbol
+		(lib_id "Amplifier_Operational:LM2902")
+		(at 292.1 200.66 0)
+		(unit 5)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "bccce325-c0af-551c-a248-0931b67c8abc")
+		(property "Reference" "U301"
+			(at 294.64 199.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TLV9004IPWR"
+			(at 297.18 201.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_SO:TSSOP-14_4.4x5mm_P0.65mm"
+			(at 292.1 200.66 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 292.1 200.66 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2058050"
+			(at 292.1 200.66 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "4"
+			(uuid "758b067c-7be6-5c68-aa8e-a744e0b8c37d")
+		)
+		(pin "11"
+			(uuid "a2a6cfb2-3a43-5be6-b011-1bd64c7ed322")
+		)
+		(instances
+			(project "PID_Board_Mini"
+				(path "/109a10fe-fbbd-565a-a05e-4e72ce0b388f/becf60ec-35a2-5e3d-8385-bea259eb9ed1"
+					(reference "U301")
+					(unit 5)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5VA")
+		(at 289.56 193.04 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "13fa4242-bf3e-5a8c-a494-cfe94de35467")
+		(property "Reference" "#PWR3001"
+			(at 289.56 190.5 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5VA"
+			(at 289.56 189.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 289.56 193.04 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 289.56 193.04 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2feb0e93-851b-5672-b1b8-e6da13a1f26c")
+		)
+		(instances
+			(project "PID_Board_Mini"
+				(path "/109a10fe-fbbd-565a-a05e-4e72ce0b388f/becf60ec-35a2-5e3d-8385-bea259eb9ed1"
+					(reference "#PWR3001")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 289.56 208.28 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "469e44f0-de85-595f-8685-ccd2f6ddd952")
+		(property "Reference" "#PWR3002"
+			(at 289.56 205.74 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 289.56 212.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 289.56 208.28 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 289.56 208.28 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "dddc8276-8a4a-5e52-875c-c845ae67ce6e")
+		)
+		(instances
+			(project "PID_Board_Mini"
+				(path "/109a10fe-fbbd-565a-a05e-4e72ce0b388f/becf60ec-35a2-5e3d-8385-bea259eb9ed1"
+					(reference "#PWR3002")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 312.42 200.66 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "8a97d3a3-b553-52b4-8f16-0fdeadef7f62")
+		(property "Reference" "C304"
+			(at 314.96 199.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 314.96 201.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 312.42 200.66 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 312.42 200.66 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1525"
+			(at 312.42 200.66 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f5ee13fa-fa0c-52e8-8e11-bad6ef069acc")
+		)
+		(pin "2"
+			(uuid "431472e1-36ba-51bd-8014-6e1aa0bd6743")
+		)
+		(instances
+			(project "PID_Board_Mini"
+				(path "/109a10fe-fbbd-565a-a05e-4e72ce0b388f/becf60ec-35a2-5e3d-8385-bea259eb9ed1"
+					(reference "C304")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+5VA")
+		(at 312.42 196.85 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "e4cb17a9-c234-5319-a026-1e88c213d40e")
+		(property "Reference" "#PWR3003"
+			(at 312.42 194.31 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+5VA"
+			(at 312.42 193.04 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 312.42 196.85 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 312.42 196.85 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3bfec9ee-82e8-5f7c-af81-32bc7088a4cf")
+		)
+		(instances
+			(project "PID_Board_Mini"
+				(path "/109a10fe-fbbd-565a-a05e-4e72ce0b388f/becf60ec-35a2-5e3d-8385-bea259eb9ed1"
+					(reference "#PWR3003")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 312.42 204.47 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "2ed790a7-74d2-5db8-ae12-964f54d36ddf")
+		(property "Reference" "#PWR3004"
+			(at 312.42 201.93 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 312.42 208.28 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 312.42 204.47 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 312.42 204.47 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1552816d-cb31-50ca-91e9-1ad6c4a461a9")
+		)
+		(instances
+			(project "PID_Board_Mini"
+				(path "/109a10fe-fbbd-565a-a05e-4e72ce0b388f/becf60ec-35a2-5e3d-8385-bea259eb9ed1"
+					(reference "#PWR3004")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(text "Gains match PID_Board rev B, so its trimpot settings carry over (sim/gains/first_flight_gains.md).\n22k + 1k DAC filter into 10k + RV  =  rev B's 0.909 x 0.955 / 20k angle path to 0.2 %."
+		(exclude_from_sim no)
+		(at 279.4 236.22 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left bottom)
+		)
+		(uuid "7b225956-5cd5-57c5-b5b8-ab36365c008a")
+	)
+	(embedded_fonts no)
+)
