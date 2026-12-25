@@ -25,7 +25,7 @@ Base-workspace variables used: `quad`, `CtrlIn`, `ideal`, `qsim`. Nothing else i
 ## How to run
 
 ```matlab
-run('C:\Users\doubi\Quadcopter Flight controller\sim\quad_plant\quad_sim_params.m')
+run('sim/quad_plant/quad_sim_params.m')
 out = sim('quad_sim');                        % default scenario: 10 s hover
 M = run_quad_scenarios();                     % all scenarios, metrics + plots
 M = run_quad_scenarios({'roll_step'});        % one scenario

@@ -8,7 +8,7 @@ Nobody has published a thrust-stand test of a 2207 ~1800KV motor with a 5x4.3x3 
 
 | Tag | Source |
 |---|---|
-| S1 | PID_Board/MOUNTING.md and README.md in this repo (frame sketch, board size, ESC/IMU placement) |
+| S1 | revisions/04_tht_rev_b/MOUNTING.md and README.md in this repo (frame sketch, board size, ESC/IMU placement) |
 | S2 | MiniQuadTestBench, Hypetrain Cricket 2306.6 2550KV full results, HQ v1s 5x4.3x3PC on a ~16 V supply: https://www.miniquadtestbench.com/assets/components/motordata/motorinfo.php?uid=282 |
 | S3 | Skystars 2207 1950KV spec and thrust table (6S, GF51433 and T5143S), via racer.lt: https://www.racer.lt/item/skystars-2207-1950kv-4-6s-brushless-motor-for-fpv-racing-drone-parts-34410.html |
 | S4 | iFlight XING-E 2207 1800KV spec (KV, 81.5 mOhm, I0 < 1.2 A @10 V, 33.8 g, 12N14P), via racer.lt: https://racer.lt/item/4-pcs-iflight-xing-e-2207-2207-1800kv-3-6s-brushless-motor-for-rc-drone-fpv-racing-24444.html |

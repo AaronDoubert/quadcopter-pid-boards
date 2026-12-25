@@ -1,14 +1,14 @@
 # PID_Board rev B: simulation specification (digital twin)
 
-Source of truth: `PID_Board/PID_Board.kicad_pro` rev B (rev B.1, 2026-10-26), read through the
+Source of truth: `revisions/04_tht_rev_b/PID_Board.kicad_pro` rev B (rev B.1, 2026-10-26), read through the
 KiCad MCP netlist export (228 components, 159 nets) and the schematic text notes, on 2026-10-31.
 Parameters: [`pid_board_params.m`](pid_board_params.m) (one struct, `pcb`).
 
 Provenance tags used below:
 - **[sch]**: from the schematic netlist or a schematic text note.
 - **[doc]**: from a document or firmware sketch:
-  - Wiring guide: `C:\Users\doubi\Downloads\Analog PID Wiring Guide — Reference through Rate Angle Loops.md` (2026-10-19)
-  - Shim sketch: `C:\Users\doubi\Downloads\mpu6050_5ch_mcp4822_138\mpu6050_5ch_mcp4822_138.ino`, a breadboard predecessor written for a different decoder wiring, **not** the PCB firmware
+  - Wiring guide: `Analog PID Wiring Guide — Reference through Rate Angle Loops.md` (2026-10-19)
+  - Shim sketch: `mpu6050_5ch_mcp4822_138.ino`, a breadboard predecessor written for a different decoder wiring, **not** the PCB firmware
   - `sim/roll_params.m` (which cites the briefing)
   - Datasheets
 - **[assumed]**: no source. Each one is listed under open questions.

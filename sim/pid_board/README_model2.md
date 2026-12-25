@@ -23,7 +23,7 @@ Simscape circuit variant is in [`ANALOG_INTERFACE.md`](ANALOG_INTERFACE.md).
 ## How to run
 
 ```matlab
-addpath('C:\Users\doubi\Quadcopter Flight controller\sim\pid_board', 'C:\Users\doubi\Quadcopter Flight controller\sim\common')
+addpath('sim/pid_board', 'sim/common')
 pid_board_params; quad_ctrl_buses;           % pcb, CtrlIn (models also do this on load if missing)
 pid_board_build                              % rebuild every model (only if the sources changed)
 res = pid_board_validate;                    % all checks, ~1 min
