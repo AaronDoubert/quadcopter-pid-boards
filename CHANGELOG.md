@@ -22,7 +22,7 @@ one in `PID_Board/`; older through-hole revisions are kept in `PID_Board/old_ver
 - **Analog side:** 4 quad op-amps instead of 7, 2 DACs instead of 5, no TL431 or VSET trim. Same gain per ohm as rev B, compared in ngspice.
 - **Integrators stay in reset until the MCU releases them.**
 - **Removed:** the unused yaw D stage, bench plants and loop jumpers. Each axis has an INJ pad for loop-gain tests instead.
-- Needs new firmware. Three DAC signals are negated; see `PID_Board_Mini/DESIGN.md`.
+- **Firmware** in `PID_Board_Mini/firmware/`: ready to flash over USB, with a console that measures the trimpots. Tested in simulation only.
 
 ## PID_Board (through-hole)
 

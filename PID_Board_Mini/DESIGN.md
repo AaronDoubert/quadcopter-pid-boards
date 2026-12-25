@@ -27,7 +27,7 @@ Yaw has no angle stage: its rate command goes straight into ERR. In volts relati
 U201 is roll, U301 pitch, U401 yaw. U202 holds the angle stage and the output sum for both roll and pitch.
 
 ## Firmware contract
-No firmware exists yet. Rev B's control ideas carry over, but the code needs writing for this chip.
+The code is in [`firmware/`](firmware/README.md). These are the facts it relies on.
 
 **DACs** (400 kHz I2C, VDD reference, code = 2048 + volts / (5VA / 4096), about 1.22 mV per step)
 

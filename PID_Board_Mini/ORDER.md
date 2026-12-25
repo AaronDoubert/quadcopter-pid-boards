@@ -7,7 +7,7 @@ Two boards, one JLCPCB cart. Neither has been built yet.
 | Arrives as | Assembled, except ten trimpots | Bare board |
 | Hand soldering | 10 trimpots | Everything, mostly through-hole |
 | Programmer | None, flashes over USB | UPDI programmer |
-| Firmware | None yet | None in this repository |
+| Firmware | [Ready to flash](firmware/README.md), tested in simulation only | None in this repository |
 | Role | Main board | Backup, easier to probe and change by hand |
 
 ## 1. Mini, assembled
@@ -26,5 +26,5 @@ Trimpots per board, bought separately from LCSC: 8 x **C118925** (100k) and 2 x 
 3. Read `PID_Board/KNOWN_ISSUES.md` and "Check before ordering" in `PID_Board/MOUNTING.md`. The film capacitor widths, GY-521 position and frame holes were never measured.
 
 ## Before the bench is available
-The Mini can be tested from a laptop with only a USB cable, before the trimpots are fitted: flashing, the LED, the motion sensor and the DACs' replies.
+The Mini can be tested from a laptop with only a USB cable, before the trimpots are fitted: flashing, the LED, the motion sensor and the DACs' replies. Steps: [`firmware/README.md`](firmware/README.md).
 Tuning, the ESC and motors need the trimpots, a meter and the battery.
