@@ -7515,7 +7515,7 @@
 				)
 			)
 		)
-		(property "Value" "LSM6DSV16X"
+		(property "Value" "LSM6DS3TR-C"
 			(at 223.52 52.07 0)
 			(effects
 				(font
@@ -7541,7 +7541,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C5267406"
+		(property "LCSC" "C967633"
 			(at 210.82 66.04 0)
 			(hide yes)
 			(effects
@@ -8263,7 +8263,7 @@
 			)
 		)
 	)
-	(text "LSM6DS3TR-C (C967633) is a cheaper drop-in"
+	(text "LSM6DSV16X (C5267406) is a lower-noise drop-in"
 		(exclude_from_sim no)
 		(at 180.34 88.9 0)
 		(effects

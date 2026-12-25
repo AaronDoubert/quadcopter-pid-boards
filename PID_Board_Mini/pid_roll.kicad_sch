@@ -3551,7 +3551,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C91185"
+		(property "LCSC" "C28323"
 			(at 261.62 78.74 90)
 			(hide yes)
 			(effects
@@ -4718,7 +4718,7 @@
 				)
 			)
 		)
-		(property "Value" "10nF C0G"
+		(property "Value" "10nF X7R"
 			(at 353.06 105.41 90)
 			(effects
 				(font
@@ -4744,7 +4744,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C85973"
+		(property "LCSC" "C57112"
 			(at 353.06 101.6 90)
 			(hide yes)
 			(effects

@@ -12,6 +12,7 @@ ATtinys, and the IMU and 5 V supply are on the board. **Not built yet, and it ne
 
 - [`PID_Board_Mini/README.md`](PID_Board_Mini/README.md): ordering, connections, trimpots, first power-up
 - [`PID_Board_Mini/DESIGN.md`](PID_Board_Mini/DESIGN.md): what changed and why, firmware contract, what was checked
+- [`PID_Board_Mini/STACK.md`](PID_Board_Mini/STACK.md): battery, ESC and receiver, and how to test the ESC
 - [`PID_Board_Mini/fab/`](PID_Board_Mini/fab/): Gerbers, BOM, placement file
 
 ## PID_Board rev B: compact through-hole board for the 5" frame

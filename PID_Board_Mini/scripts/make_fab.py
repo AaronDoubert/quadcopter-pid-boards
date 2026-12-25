@@ -3,8 +3,8 @@ import csv, os, re, sys
 import xml.etree.ElementTree as ET
 xml, pos, out = sys.argv[1:4]
 # Angle to add to KiCad's rotation, found by check_rotation.py from the EasyEDA/LCSC footprint of each exact part. Everything else is 0.
-# The LED (C2286) shows up there as 180 only because its pads are numbered the other way round: matched by polarity it is 0.
-ROT = {"C68987": 270, "C167753": 180, "C529355": 270, "C5267406": 180, "C2651899": 270, "C2071056": 270, "C51118": 270, "C7519": 270, "C2058050": 270}
+# The LED (C2286) and TVS (C19077512) show up there as 180 only because their pads are numbered the other way round: matched by polarity they are 0.
+ROT = {"C68987": 270, "C167753": 180, "C529355": 270, "C2651899": 270, "C2071056": 270, "C51118": 270, "C7519": 270, "C2058050": 270}
 G = {}
 for c in ET.parse(xml).getroot().iter("comp"):
     r = c.get("ref"); f = {p.get("name"): p.get("value") for p in c.iter("property")}

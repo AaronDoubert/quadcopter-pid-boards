@@ -67,6 +67,17 @@ SP, ERR, P, I, D, U and INJ per axis (yaw: ERR, P, I, U, INJ), all relative to V
 **INJ** adds -1 x its voltage to ERR through 10k. Drive it with the AD3 through a capacitor, or with the signal centred on VG, and compare
 signals around the loop to get the loop gain. Leave it open to fly.
 
+## Motion sensor choice
+LSM6DS3TR-C, about $1.30. The LSM6DSV16X fits the same pads with the same wiring but costs about $2.90 and needs different register code. Datasheet noise:
+
+| | LSM6DS3TR-C | LSM6DSV16X |
+|---|---|---|
+| Gyro | 5 mdps/rtHz | 2.8 mdps/rtHz |
+| Accelerometer | 90 ug/rtHz | 60 ug/rtHz |
+
+The rev B sensor (MPU-6050) is also 5 mdps/rtHz, and vibration on a quad is much larger than either figure.
+If you swap it, the assembler's rotation differs by 180 degrees: rerun `scripts/check_rotation.py`.
+
 ## Layout
 - Four layers: signals and ground pour on top and bottom, one unbroken GND plane, one unbroken +5VA plane.
 - The IMU is at the centre of the board. The buck converter is in the rear-left corner, away from the IMU.

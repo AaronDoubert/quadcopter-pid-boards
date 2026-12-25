@@ -49,12 +49,12 @@ sl.LCSC.update({(v, R0402): c for v, c in {
     "27k": "C25771", "33k": "C25779", "47k": "C25792", "100k": "C25741", "1M": "C26083", "10k 0.1%": "C190095"}.items()})
 sl.LCSC.update({
     ("100nF", FP["C0402"]): "C1525", ("100nF 50V", FP["C0603"]): "C14663", ("100nF X7R", FP["C0603"]): "C14663",
-    ("1uF", FP["C0402"]): "C52923", ("1nF", FP["C0402"]): "C1523", ("220nF", FP["C0402"]): "C326590",
-    ("10nF C0G", FP["C0603"]): "C85973", ("10uF", FP["C0603"]): "C19702", ("1uF X7R", FP["C0805"]): "C91185",
-    ("22uF", FP["C0805"]): "C29277", ("10uF 50V", FP["C1206"]): "C13585",
+    ("1uF", FP["C0402"]): "C52923", ("1nF", FP["C0402"]): "C1523", ("220nF", FP["C0402"]): "C16772",
+    ("10nF X7R", FP["C0603"]): "C57112", ("10uF", FP["C0603"]): "C19702", ("1uF X7R", FP["C0805"]): "C28323",
+    ("22uF", FP["C0805"]): "C45783", ("10uF 50V", FP["C1206"]): "C13585",
     "600R": "C1002", "4.7uH": "C167753", "TLV9004IPWR": "C2058050", "74HC4066PW": "C2651899", "MCP4728-E/UN": "C108207",
-    "STM32G431CBT6": "C529355", "LSM6DSV16X": "C5267406", "AP63205WU-7": "C2071056", "AP2112K-3.3": "C51118",
-    "USBLC6-2SC6": "C7519", "BAV99S": "C68987", "B5819W": "C8598", "SMF18A": "C123787", "red": "C2286",
+    "STM32G431CBT6": "C529355", "LSM6DS3TR-C": "C967633", "AP63205WU-7": "C2071056", "AP2112K-3.3": "C51118",
+    "USBLC6-2SC6": "C7519", "BAV99S": "C68987", "B5819W": "C8598", "SMF18A": "C19077512", "red": "C2286",
     "ELRS_RX": "C160404", "ESC_4in1": "C160407", "USB_Micro": "C132560", "BOOT": "C843674", "100k": "C118925", "50k": "C124984",
 })
 sl.GLOBAL.update({"VG", "I_HOLD", "U_ROLL", "U_PITCH", "U_YAW", "ROLL_RATE", "PITCH_RATE", "YAW_RATE", "ROLL_ANGLE_N",
@@ -140,7 +140,7 @@ def rate_cell(sh, n, ax, sp_net, i_res, with_d, sum_ref, sum_unit, rv):
     terms = [("P_OUT", [R("10k")]), ("I_OUT", [R("10k")])]
     if with_d:
         stage(sh, 353.06, r1, u, 4, "", "VG", inputs=[(e, [R("27k"), C("100nF X7R", "C0603")])],
-              fb=[[R("47k"), ("RV", f"RV{n}03", "100k", rv[2])], [C("10nF C0G", "C0603")]],
+              fb=[[R("47k"), ("RV", f"RV{n}03", "100k", rv[2])], [C("10nF X7R", "C0603")]],
               out_net="D_OUT", tp=nx("TP"), title=f"4  Filtered D ({u}D)")
         terms.append(("D_OUT", [R("10k")]))
     stage(sh, 73.66, r2, sum_ref, sum_unit, "", "VG", inputs=terms, fb=[[R("10k")]], out_net=out, tp=nx("TP"),
@@ -333,7 +333,7 @@ def root_sheet(sh, root_uuid):
 
     sh.text("IMU: SPI, +-2000 dps", 180.34, 40.64, 1.8)
     X, Y = 210.82, 66.04
-    t = sh.place("Sensor_Motion", "LSM6DS3", "U2", "LSM6DSV16X", FP["LGA14"], X, Y, 0, ref_xy=(X - 10.16, Y - 13.97), val_xy=(X + 12.7, Y - 13.97))
+    t = sh.place("Sensor_Motion", "LSM6DS3", "U2", "LSM6DS3TR-C", FP["LGA14"], X, Y, 0, ref_xy=(X - 10.16, Y - 13.97), val_xy=(X + 12.7, Y - 13.97))
     for num, net in {"12": "IMU_CS", "13": "IMU_SCK", "14": "IMU_MOSI", "1": "IMU_MISO", "4": "IMU_INT", "9": None}.items():
         sh.pin_net(t, "U2", num, net, stub=0 if net is None else 2.54)
     a, b = t["2"][:2], t["3"][:2]
@@ -342,7 +342,7 @@ def root_sheet(sh, root_uuid):
     sh.pwr("+3V3", *t["5"][:2]); sh.wire(t["5"][:2], t["8"][:2]); sh.pwr("GND", *t["6"][:2])
     sh.expect("+3V3", "U2.5", "U2.8")
     cap(sh, 241.3, 54.61, "C17", "100nF", FP["C0402"], "+3V3"); cap(sh, 252.73, 54.61, "C18", "100nF", FP["C0402"], "+3V3")
-    sh.text("LSM6DS3TR-C (C967633) is a cheaper drop-in", 180.34, 88.9, 1.3, False)
+    sh.text("LSM6DSV16X (C5267406) is a lower-noise drop-in", 180.34, 88.9, 1.3, False)
 
     sh.text("DACs: 12-bit, VDD reference, one I2C bus each (both parts answer at 0x60)", 279.4, 40.64, 1.8)
     for i, (u, sfx, chans, c0, r0) in enumerate((("U3", "A", ("ROLL_ANGLE_N", "ROLL_RATE", "ROLL_CMD", "YAW_RATE"), 19, 7),

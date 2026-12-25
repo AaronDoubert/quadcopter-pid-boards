@@ -2447,7 +2447,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C123787"
+		(property "LCSC" "C19077512"
 			(at 60.96 64.77 270)
 			(hide yes)
 			(effects
@@ -3336,7 +3336,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C29277"
+		(property "LCSC" "C45783"
 			(at 187.96 80.01 0)
 			(hide yes)
 			(effects
@@ -3461,7 +3461,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C29277"
+		(property "LCSC" "C45783"
 			(at 203.2 80.01 0)
 			(hide yes)
 			(effects
@@ -4949,7 +4949,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C326590"
+		(property "LCSC" "C16772"
 			(at 248.92 135.89 0)
 			(hide yes)
 			(effects

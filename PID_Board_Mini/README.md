@@ -12,7 +12,7 @@ except the ten trimpots, which stay through-hole so the loops can still be tuned
 | DACs | 5 x MCP4822 | 2 x MCP4728 |
 | Quad op-amps | 7 | 4 |
 | Trimpots | 12 | 10 |
-| IMU | GY-521 module | LSM6DSV16X on the board |
+| IMU | GY-521 module | LSM6DS3TR-C on the board |
 | 5 V supply | external buck module | on the board |
 | Level shifters, 74HC138, TL431, jumpers | yes | none |
 
@@ -46,6 +46,8 @@ The PID is still fully analog, with the same gains per ohm as rev B. [`DESIGN.md
 
 **Check the J1 order against your ESC's own cable with a meter first.** Swapping BAT+ and BAT- there is the easiest way to kill a board.
 D1 blocks a reversed battery from the power supply, but not from the motor and current-sense pins.
+
+See [`STACK.md`](STACK.md) for the battery, ESC and receiver, and how to test the ESC first.
 
 The battery input is for **2S to 4S only**. The board mounts on 30.5 x 30.5 mm M3 holes, with the FRONT mark forward.
 
