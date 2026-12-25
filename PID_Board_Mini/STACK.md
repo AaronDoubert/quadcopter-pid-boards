@@ -17,7 +17,7 @@ The battery connects **only to the ESC**. The flight controller gets its power t
 | ELRS 2.4 GHz receiver, for example RadioMaster RP1 | 5 V, CRSF output |
 | JST-SH 1.0 mm 4-pin pigtail | For J2. Solder the free ends to the receiver. |
 | JST-SH 1.0 mm 8-pin cable | For J1, if one didn't come with the ESC |
-| ELRS 2.4 GHz radio | It must be the ELRS version, on the same band as the receiver |
+| ELRS 2.4 GHz radio, for example RadioMaster T8L | It must be the ELRS version, on the same band as the receiver. The T8L needs two 18650 cells. |
 | Smoke stopper with an XT60, or a current-limited bench supply | For every first power-up |
 | Balance charger for 4S LiPo | Never charge without the balance plug, or unattended |
 
@@ -28,13 +28,14 @@ The simulation puts hover near 7 A, but full throttle is far higher.
 The listing says 6-18 V, 10 A continuous and 30 A for 30 s per channel, and PWM / OneShot / DShot. A full 4S pack is 16.8 V, so voltage margin
 is thin: fit the capacitor. The simulated motors draw 12-16 A each at full throttle, above the continuous rating, so **limit throttle in firmware**.
 
-**8-pin order.** No pinout is published for the 30A. The same maker's 60A manual shows this order, which is what J1 uses:
+**8-pin order.** The leaflet that came with the ESC gives this order, which is what J1 uses:
 
 | J1 pin | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
 |---|---|---|---|---|---|---|---|---|
 | | BAT- | BAT+ | M1 | M2 | M3 | M4 | unused | current |
 
-Treat it as likely, not proven. Some 8-pin cables also swap end for end, which would put battery voltage on the wrong pins.
+The leaflet doesn't say which end of the connector is pin 1, and some 8-pin cables swap end for end. Either would put battery voltage on the
+wrong pins, so still do step 5 below. The leaflet's pulse range is 800-1050 us for idle and arming, and 1050-2000 us to run.
 
 ## Test the ESC now, before buying anything around it
 No props at any point. Stop if anything gets hot or smells.

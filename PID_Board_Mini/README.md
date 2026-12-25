@@ -32,6 +32,8 @@ The PID is still fully analog, with the same gains per ohm as rev B. [`DESIGN.md
 <img src="pcb_top_render.png" width="420"> <img src="pcb_bottom_render.png" width="420">
 
 ## Ordering
+Step by step, with rev B as a backup: [`ORDER.md`](ORDER.md).
+
 - 4 layers, 1.6 mm, 1 oz. Smallest track 0.15 mm, smallest gap 0.1 mm, vias 0.5 / 0.3 mm. All SMD parts are on the top.
 - The assembly files leave out the trimpots. Buy them from the full BOM and hand-solder them.
 - **Check part rotation in the assembler's preview.** The rotations were worked out against EasyEDA's footprints but not tested in an order.
